@@ -1,1 +1,34 @@
-sdasdas
+# 1. TEAM GROUPS 
+
+We decided to divide our team in 3 couples. We will try to share all roles depending on the iteration in order to get everyone to experience every role. 
+One person of the couple will upload and update the designated part and will correspond as work done for the couple. The couples are:
+* Gonzalo Arévalo and Gonzalo Gómez
+* Lucía de Ancos and Alejandro Sánchez
+* Furkan and Jakub Konieczny
+
+In order to organize our project we decided to assing the following to the different roles:
+* _Secretary_: In charge of documentation.
+* _Project manager_: In charge of taking the decisions in the project in case of doubt.
+
+# 2. FUNCTIONAL REQUIREMENTS
+
+We discussed about the statement of the project and we concluded that the functional requirements for each type of user of Pilgrimfy (pilgrims, business owners, owners of Pilgrimfy) will be: (decided in _Meeting1_)
+
+Business owners:
+* FR1. Business profile management
+* FR2. Business comment section management
+* FR3. Offers to pilgrims management
+
+Pilgrims:
+* FR4. Route planning management
+* FR5. Current position information
+* FR6. Route blog administration 
+* FR7. Pilgrims comment section management
+
+Application owners:
+* FR8. Consult statistics
+
+
+
+
+
