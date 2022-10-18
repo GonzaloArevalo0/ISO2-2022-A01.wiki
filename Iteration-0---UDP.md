@@ -29,7 +29,17 @@ Application owners:
 * FR8. Consult statistics
 
 ### FUNCTIONAL REQUIREMENTS EXPLANATION
-For a better understanding of the functional requirements presented, we decided to explain what function every FR is including. 
+For a better understanding of the functional requirements presented, we decided to explain what function every FR is including.
 
-For `FR3` we thought that it would be really interesting for the business owners to make an offer to the pilgrims (who have agreed to share specified data) in order to make them be known and also to encourage the pilgrims to make another trip.In `FR4` we offer the pilgrims the option to plan the stages indicating them the available resources at that time and they can also look for information about other paths in order to make sure they choose the best option for their trip. `FR5` englobes the searching of different resources at any point of the route and the display of all the stages the pilgrim planned. `FR6` will represent the action of creating a blog, from the pilgrim side, based on his experience along the route (photos, reviews of resources...).`FR7` seeks to pilgrims can comment the different bussinesses included in the application. `FR8` includes that managers of the application can check some statistics such as the number of bussiness, number of pilgrims users, number of pilgrims reviews and marks and analysis of pilgrims route in order to recommend a new one.   
+
+`FR3` gives the possibility to business owners to make an offer to the pilgrims (who have agreed to share specified data) in order to make them be known and also to encourage the pilgrims to make another trip.
+
+`FR4` pilgrims are offered the option to plan the stages indicating them the available resources at that time and they can also look for information about other paths in order to make sure they choose the best option for their trip. 
+
+
+`FR5` englobes the searching of different resources at any point of the route and the display of all the stages the pilgrim planned.
+
+ `FR6` will represent the action of creating a blog, from the pilgrim side, based on his experience along the route (photos, reviews of resources...).
+
+`FR7` seeks to pilgrims can comment the different bussinesses included in the application. `FR8` includes that managers of the application can check some statistics such as the number of bussiness, number of pilgrims users, number of pilgrims reviews and marks and analysis of pilgrims route in order to recommend a new one.   
 
