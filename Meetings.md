@@ -10,14 +10,18 @@ An hour and a half of meeting in order to make sure everyone understands the pro
 4. Functional requirements
 ```
 _1. ROLES ELECTION AND TEAM GROUPS CREATION_
+
 We all decided to assign each role to each person as explained in [roles](#Home)
 
 _2. MEETING SCHEDULE_
+
 We decided to meet every Monday as predetermined day and the time will be set in the meeting before, in order to fit everyone's schedule.
 
  _3. FIRST TOUCH WITH THE PROJECT STATEMENT_
+
 We all together read the project statement uploaded and made sure everyone understands what the project consists of.
 
 _4. FUNCTIONAL REQUIREMENTS_
+
 We discussed about all the functions described in the statement and transformed them into functional requirements. We also explained on what did we based our decisions to make the [functional requirements](#Iteration 0 UDP)
 
