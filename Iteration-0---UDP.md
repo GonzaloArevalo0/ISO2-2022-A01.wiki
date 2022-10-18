@@ -28,7 +28,7 @@ Pilgrims:
 Application owners:
 * FR8. Consult statistics
 
-### FUNCTIONAL REQUIREMENTS EXPLANATION
+**### 2.1. FUNCTIONAL REQUIREMENTS EXPLANATION:**
 For a better understanding of the functional requirements presented, we decided to explain what function every FR is including.
 
 `FR1` allows the bussines owners to add, edit, delete, display every detail about their bussiness
