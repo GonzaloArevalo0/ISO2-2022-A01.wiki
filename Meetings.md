@@ -11,7 +11,7 @@ An hour and a half of meeting in order to make sure everyone understands the pro
 ```
 _1. ROLES ELECTION AND TEAM GROUPS CREATION_
 
-We all decided to assign each role to each person as explained in [roles](Iteration-0---UDP#1-team-groups)
+We all decided to assign each role to each person as explained in [roles](Iteration-0---UDP#1-team-groups).
 
 _2. MEETING SCHEDULE_
 
@@ -23,4 +23,4 @@ We all together read the project statement uploaded and made sure everyone under
 
 _4. FUNCTIONAL REQUIREMENTS_
 
-We discussed about all the functions described in the statement and transformed them into functional requirements. We also explained on what did we based our decisions to make the [functional requirements](https://github.com/GonzaloArevalo0/ISO2-2022-A01/wiki/Iteration-0-UDP#2-functional-requirements)
+We discussed about all the functions described in the statement and transformed them into functional requirements. We also explained on what did we based our decisions to make the [functional requirements](Iteration-0---UDP#2-functional-requirements)
