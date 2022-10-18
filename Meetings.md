@@ -11,7 +11,7 @@ An hour and a half of meeting in order to make sure everyone understands the pro
 ```
 _1. ROLES ELECTION AND TEAM GROUPS CREATION_
 
-We all decided to assign each role to each person as explained in [roles](Home)
+We all decided to assign each role to each person as explained in [roles](Iteration-0-UDP)
 
 _2. MEETING SCHEDULE_
 
