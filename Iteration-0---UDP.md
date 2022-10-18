@@ -17,10 +17,10 @@ We discussed about the statement of the project and we concluded that the functi
 Business owners:
 * FR1. Business profile management
 * FR2. Business comment section management
-* FR3. Offers to pilgrims management
+* FR3. Offers to pilgrims management: We have thought that it would be really interesting for the business owners to make an offer to the pilgrims(who have agreed to share specified data) in order to make them be known and also to encourage the pilgrims to make another trip
 
 Pilgrims:
-* FR4. Route planning management
+* FR4. Route planning management: In this functional requirement we offer the pilgrims the option to plan the stages indicating them the available resources at that time and they can also look for information about other paths in order to make sure they choose the best option for them 
 * FR5. Current position information
 * FR6. Route blog administration 
 * FR7. Pilgrims comment section management
