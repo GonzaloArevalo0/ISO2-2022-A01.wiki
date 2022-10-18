@@ -11,7 +11,7 @@ An hour and a half of meeting in order to make sure everyone understands the pro
 ```
 _1. ROLES ELECTION AND TEAM GROUPS CREATION_
 
-We all decided to assign each role to each person as explained in [roles](#[Home](https://github.com/GonzaloArevalo0/ISO2-2022-A01/wiki/Iteration-0-UDP#2-functional-requirements))
+We all decided to assign each role to each person as explained in [roles](Home)
 
 _2. MEETING SCHEDULE_
 
