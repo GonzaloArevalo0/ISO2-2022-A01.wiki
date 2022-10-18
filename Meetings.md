@@ -23,5 +23,4 @@ We all together read the project statement uploaded and made sure everyone under
 
 _4. FUNCTIONAL REQUIREMENTS_
 
-We discussed about all the functions described in the statement and transformed them into functional requirements. We also explained on what did we based our decisions to make the [functional requirements](#Iteration 0 UDP)
-
+We discussed about all the functions described in the statement and transformed them into functional requirements. We also explained on what did we based our decisions to make the [functional requirements](https://github.com/GonzaloArevalo0/ISO2-2022-A01/wiki/Iteration-0-UDP#2-functional-requirements)
