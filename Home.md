@@ -1,5 +1,6 @@
 # Welcome to the ISO2-2022-A01 wiki!
 
+We are a team of 6 people composed by:
 ```
 Gonzalo Arévalo Gómez - project manager
 
