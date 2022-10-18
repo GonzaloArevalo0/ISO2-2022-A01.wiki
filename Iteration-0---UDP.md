@@ -30,6 +30,7 @@ Application owners:
 
 
 
-FR3:We have thought that it would be really interesting for the business owners to make an offer to the pilgrims (who have agreed to share specified data) in order to make them be known and also to encourage the pilgrims to make another trip
-FR4:In this functional requirement we offer the pilgrims the option to plan the stages indicating them the available resources at that time and they can also look for information about other paths in order to make sure they choose the best option for their trip
+FR3:We have thought that it would be really interesting for the business owners to make an offer to the pilgrims (who have agreed to share specified data) in order to make them be known and also to encourage the pilgrims to make another trip.
+
+FR4:In this functional requirement we offer the pilgrims the option to plan the stages indicating them the available resources at that time and they can also look for information about other paths in order to make sure they choose the best option for their trip.
 
