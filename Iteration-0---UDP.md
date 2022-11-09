@@ -14,48 +14,61 @@ In order to organize our project we decided to assing the following to the diffe
 
 We discussed about the statement of the project and we concluded that the functional requirements for each type of user of Pilgrimfy (pilgrims, business owners, owners of Pilgrimfy) will be: (decided in _Meeting1_)
 
+All users:
+* FR1. Login
 Business owners:
-* FR1. Business profile management
-* FR2. Business comment section management
-* FR3. Offers to pilgrims management 
+* FR2. Business profile management
+* FR3. Business comment section management
+* FR4. Offers to pilgrims management 
 
 Pilgrims:
-* FR4. Route planning management 
-* FR5. Current position information
-* FR6. Route blog administration 
-* FR7. Pilgrims comment section management
+* FR5. Route planning management 
+* FR6. Current position information
+* FR7. Route blog administration 
+* FR8. Pilgrims comment section management
 
 Application owners:
-* FR8. Consult statistics
+* FR9. Consult statistics
 
-All users:
-* FR9. Login
+
 
 **2.1. FUNCTIONAL REQUIREMENTS EXPLANATION:**
 
 For a better understanding of the functional requirements presented, we decided to explain what function every FR is including.
 
-`FR1` allows the bussines owners to add, edit, delete, display every detail about their bussiness
+`FR1` as it name says, a login will be implemented to establish the different type of users described before. Credentials will be needed to access the platform.
 
-`FR2` let the owners read and answer to pilgrims comments
+`FR2` allows the bussines owners to add, edit, delete, display every detail about their bussiness
 
-
-`FR3` gives the possibility to business owners to make an offer to the pilgrims (who have agreed to share specified data) in order to make them be known and also to encourage the pilgrims to make another trip.
-
-`FR4` pilgrims are offered the option to plan the stages indicating them the available resources at that time and they can also look for information about other paths in order to make sure they choose the best option for their trip. 
+`FR3` let the owners read and answer to pilgrims comments
 
 
-`FR5` englobes the searching of different resources at any point of the route and the display of all the stages the pilgrim planned.
+`FR4` gives the possibility to business owners to make an offer to the pilgrims (who have agreed to share specified data) in order to make them be known and also to encourage the pilgrims to make another trip.
 
- `FR6` will represent the action of creating a blog, from the pilgrim side, based on his experience along the route (photos, reviews of resources...).
-
-`FR7` seeks to pilgrims can comment the different bussinesses included in the application. 
-
-`FR8` includes that managers of the application can check some statistics such as the number of bussiness, number of pilgrims users, number of pilgrims reviews and marks and analysis of pilgrims route in order to recommend a new one.
-
-`FR9` as it name says, a login will be implemented to establish the different type of users described before. Credentials will be needed to access the platform.
+`FR5` pilgrims are offered the option to plan the stages indicating them the available resources at that time and they can also look for information about other paths in order to make sure they choose the best option for their trip. 
 
 
+`FR6` englobes the searching of different resources at any point of the route and the display of all the stages the pilgrim planned.
+
+ `FR7` will represent the action of creating a blog, from the pilgrim side, based on his experience along the route (photos, reviews of resources...).
+
+`FR8` seeks to pilgrims can comment the different bussinesses included in the application. 
+
+`FR9` includes that managers of the application can check some statistics such as the number of bussiness, number of pilgrims users, number of pilgrims reviews and marks and analysis of pilgrims route in order to recommend a new one.
+
+
+
+| FR# | UC | PRIORITY | ITERATION | DEFINITION |
+| FR1 | UC1 | 1 | It1 | Login |
+| FR3 | UC2 | 4 | It2 | Bussiness profile management  |
+| FR4 | UC3 | 3 | It2 | Bussiness comment section management |
+| FR2 | UC4 | 2 |  
+| FR5 | UC5 | 3 |
+| FR6 | UC6 | 3 |
+| FR7 | UC7 | 3 |
+| FR8 | UC8 | 5 |
+| FR9 | UC9 | 1 |
+  
 P1: Login
 P2: Business profile management and route planning management
 P3: Current position info and offers to pilgrims management.
