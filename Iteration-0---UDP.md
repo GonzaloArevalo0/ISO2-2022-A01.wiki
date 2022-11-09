@@ -16,6 +16,7 @@ We discussed about the statement of the project and we concluded that the functi
 
 All users:
 * FR1. Login
+
 Business owners:
 * FR2. Business profile management
 * FR3. Business comment section management
