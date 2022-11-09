@@ -58,6 +58,8 @@ For a better understanding of the functional requirements presented, we decided 
 `FR9` includes that managers of the application can check some statistics such as the number of bussiness, number of pilgrims users, number of pilgrims reviews and marks and analysis of pilgrims route in order to recommend a new one.
 
 
+To continue, we map the Functional Requirements to the Use Cases (UCs) and prioritize UC considering the criteria of giving more priority to the basic management of the information and less to the complementary services. Finally, we map UCs to iterations, considering the milestones of each stage
+
 
 | FR# | UC | PRIORITY | ITERATION | DEFINITION |
 | --- | --- | --- | --- | --- |
@@ -70,4 +72,12 @@ For a better understanding of the functional requirements presented, we decided 
 | FR7 | UC7 | 4 | It7 | Route blog administration |
 | FR8 | UC8 | 4 | It8 | Pilgrims comment section management |
 | FR9 | UC9 | 5 | It9 | Consult Statistics |
+
+
+In addition, we have maped the UCs to iteration, and determined which of those iterations belong to each cycle of UDP. The It0 has been realized in  the inception phase where we defined the life cycle goals. In the elaboration phase, we determined the system architecture baseline, here we have included It1, It2, It5. In the construction phase, we included the iterations that corresponds to the initial working capability: It3,It4,It6,It7,It8,It9. And in transition phase, we included one last iteration for product delivery It10.  
+
+| INCEPTION | ELABORATION | CONSTRUCTION | TRANSITION |
+| --- | --- | --- | --- |
+| It0 | It1, It2, It5 | It3,It4,It6,It7,It8,It9 | It10 |
+
   
