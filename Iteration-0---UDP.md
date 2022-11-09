@@ -83,6 +83,11 @@ In addition, we have maped the UCs to iteration, and determined which of those i
 
 # 3. USE CASE DIAGRAMS
 
+![](https://github.com/GonzaloArevalo0/ISO2-2022-A01/blob/documentation/wikiPhotos/UCBusinessOwner.PNG)
+![](https://github.com/GonzaloArevalo0/ISO2-2022-A01/blob/documentation/wikiPhotos/UCPilgrim.PNG)
+![](https://github.com/GonzaloArevalo0/ISO2-2022-A01/blob/documentation/wikiPhotos/UCAppOwner.PNG)
+
+
 # 4. TIME ESTIMATION
 
 PILIGRIMS
