@@ -89,7 +89,7 @@ In addition, we have maped the UCs to iteration, and determined which of those i
 
 
 # 4. TIME ESTIMATION
-
+In order to calculate the estimated time for each of the disciplines we have based ourselves on the estimated effort in hours between the client and the server. This time estimation is justified by other project experiences.  The time of the disciplines corresponds to the effort made by the couple as we have worked in this way. We also take into account the use of the springs made.
 PILIGRIMS
 | REC | UC | DEFINITION | PRIORITY | REQS | ANALYSIS | DESING | IMPLEMENTATION | TESTING |
 | :--: | :--: | :--: | :--:| :--: | :--: | :--: | :--: | :--: |
