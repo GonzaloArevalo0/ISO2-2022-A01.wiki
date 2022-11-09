@@ -81,4 +81,13 @@ In addition, we have maped the UCs to iteration, and determined which of those i
 | It0 | It1, It2, It5 | It3, It4, It6, It7, It8, It9 | It10 |
 
 
-  
+# 3. USE CASE DIAGRAMS
+
+# 4. TIME ESTIMATION
+
+PILIGRIMS
+| REC | UC | DEFINITION | PRIORITY | REQS | ANALYSIS | DESING | IMPLEMENTATION | TESTING
+| -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| 
+
+
