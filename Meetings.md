@@ -24,3 +24,13 @@ We all together read the project statement uploaded and made sure everyone under
 _4. FUNCTIONAL REQUIREMENTS_
 
 We discussed about all the functions described in the statement and transformed them into functional requirements. We also explained on what did we based our decisions to make the [functional requirements](Iteration-0---UDP#2-functional-requirements).
+
+
+# MEETING #1 (09/11/2022)
+
+```
+1. Planning of the project
+ 1.1 Iterations priorities
+ 1.2 Time estimation
+ 1.3 Use case diagram
+```
