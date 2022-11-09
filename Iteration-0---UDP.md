@@ -100,7 +100,7 @@ In order to calculate the estimated time for each of the disciplines we have bas
 | FR7 | UC7 | Route blog administration | 4 | 2 | 3 | 4 | 8 | 5 |
 | FR8 | UC8 | Pilgrims comment section management | 4 | 3 | 2 | 5 | 8 | 3 |
 
-BUSINESS OWNER
+*BUSINESS OWNER*
 | REC | UC | DEFINITION | PRIORITY | REQS | ANALYSIS | DESING | IMPLEMENTATION | TESTING
 | :--: | :--: | :--: | :--: | :--: | :--: | :--: | :--: | :--: |
 | FR1 | UC1 | Login | 1 | 2 | 3 | 2 | 2 | 1 | 
