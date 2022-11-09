@@ -108,14 +108,12 @@ In order to calculate the estimated time for each of the disciplines we have bas
 | FR3 | UC3 | Bussiness comment section management  | 4 | 6 | 2 | 8 | 5 | 3 | 
 | FR4 | UC4 | Offers to pilgrims management  | 3 | 7 | 5 | 6 | 10 | 4 | 
 
-*APP OWNER*
+*APPLICATION OWNER*
 | REC | UC | DEFINITION | PRIORITY | REQS | ANALYSIS | DESING | IMPLEMENTATION | TESTING |
 | :--: | :--: | :--: | :--:| :--: | :--: | :--: | :--: | :--: |
 | FR1 | UC1 | Login | 1 | 2 | 2 | 3 | 3 | 1 |
-| FR5 | UC5 | Route Planning Management | 2 | 5 | 4 | 12 | 20 | 22 | 5 |
-| FR6 | UC6 | Current position information | 3 | 2 | 3 | 15 | 18 | 8 |
-| FR7 | UC7 | Route blog administration | 4 | 2 | 3 | 4 | 8 | 5 |
-| FR8 | UC8 | Pilgrims comment section management | 4 | 3 | 2 | 5 | 8 | 3 |
+| FR9 | UC9 | Consult Statistics | 5 | 9 | 6 | 13 | 17 | 20 | 6 |
+
 
 
 
