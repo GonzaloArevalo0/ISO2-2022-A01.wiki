@@ -62,14 +62,14 @@ For a better understanding of the functional requirements presented, we decided 
 | FR# | UC | PRIORITY | ITERATION | DEFINITION |
 | --- | --- | --- | --- | --- |
 | FR1 | UC1 | 1 | It1 | Login |
-| FR3 | UC2 | 4 | It2 | Bussiness profile management  |
-| FR4 | UC3 | 3 | It2 | Bussiness comment section management |
-| FR2 | UC4 | 2 |  
-| FR5 | UC5 | 3 |
-| FR6 | UC6 | 3 |
-| FR7 | UC7 | 3 |
-| FR8 | UC8 | 5 |
-| FR9 | UC9 | 1 |
+| FR2 | UC2 | 2 | It2 | Bussiness profile management  |
+| FR3 | UC3 | 4 | It6 | Bussiness comment section management |
+| FR4 | UC4 | 3 | It4 | Offers to pilgrims management |
+| FR5 | UC5 | 2 | It3 | Route Planning Management |
+| FR6 | UC6 | 3 | It5 | Current position information |
+| FR7 | UC7 | 4 | It7 | Route blog administration |
+| FR8 | UC8 | 4 | It8 | Pilgrims comment section management |
+| FR9 | UC9 | 5 | It9 | Consult Statistics |
   
 P1: Login
 P2: Business profile management and route planning management
