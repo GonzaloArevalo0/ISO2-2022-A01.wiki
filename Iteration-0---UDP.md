@@ -112,7 +112,7 @@ In order to calculate the estimated time for each of the disciplines we have bas
 | REC | UC | DEFINITION | PRIORITY | REQS | ANALYSIS | DESING | IMPLEMENTATION | TESTING |
 | :--: | :--: | -- | :--:| :--: | :--: | :--: | :--: | :--: |
 | FR1 | UC1 | Login | 1 | 2 | 2 | 3 | 3 | 1 |
-| FR9 | UC9 | Consult Statistics | 5 | 9 | 6 | 13 | 17 | 2 | 6 |
+| FR9 | UC9 | Consult Statistics | 5 | 3 | 6 | 13 | 17 | 2 | 6 |
 
 
 
