@@ -93,7 +93,7 @@ In order to calculate the estimated time for each of the disciplines we have bas
 
 *PILGRIMS*
 | REC | UC | DEFINITION | PRIORITY | REQS | ANALYSIS | DESING | IMPLEMENTATION | TESTING |
-| :--: | :--: | :--: | :--:| :--: | :--: | :--: | :--: | :--: |
+| :--: | :--: | -- | :--:| :--: | :--: | :--: | :--: | :--: |
 | FR1 | UC1 | Login | 1 | 2 | 2 | 3 | 3 | 1 |
 | FR5 | UC5 | Route Planning Management | 2 | 5 | 4 | 12 | 20 | 22 | 5 |
 | FR6 | UC6 | Current position information | 3 | 2 | 3 | 15 | 18 | 8 |
@@ -102,7 +102,7 @@ In order to calculate the estimated time for each of the disciplines we have bas
 
 *BUSINESS OWNER*
 | REC | UC | DEFINITION | PRIORITY | REQS | ANALYSIS | DESING | IMPLEMENTATION | TESTING
-| :--: | :--: | :--: | :--: | :--: | :--: | :--: | :--: | :--: |
+| :--: | :--: | -- | :--: | :--: | :--: | :--: | :--: | :--: |
 | FR1 | UC1 | Login | 1 | 2 | 3 | 2 | 2 | 1 | 
 | FR2 | UC2 | Bussiness profile managent  | 2 | 4 | 5 | 11 | 7 | 4 | 
 | FR3 | UC3 | Bussiness comment section management  | 4 | 6 | 2 | 8 | 5 | 3 | 
@@ -110,7 +110,7 @@ In order to calculate the estimated time for each of the disciplines we have bas
 
 *APPLICATION OWNER*
 | REC | UC | DEFINITION | PRIORITY | REQS | ANALYSIS | DESING | IMPLEMENTATION | TESTING |
-| :--: | :--: | :--: | :--:| :--: | :--: | :--: | :--: | :--: |
+| :--: | :--: | -- | :--:| :--: | :--: | :--: | :--: | :--: |
 | FR1 | UC1 | Login | 1 | 2 | 2 | 3 | 3 | 1 |
 | FR9 | UC9 | Consult Statistics | 5 | 9 | 6 | 13 | 17 | 20 | 6 |
 
