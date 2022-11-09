@@ -62,8 +62,8 @@ To continue, we map the Functional Requirements to the Use Cases (UCs) and prior
 
 
 | FR# | UC | PRIORITY | ITERATION | DEFINITION |
-| --- | --- | --- | --- | --- |
-|: FR1 :|: UC1 :|: 1 :|: It1 :|: Login :|
+| :---: | :---: | :---: | :---: | :---: |
+| FR1 | UC1 | 1 | It1 | Login |
 | FR2 | UC2 | 2 | It2 | Bussiness profile management  |
 | FR3 | UC3 | 4 | It6 | Bussiness comment section management |
 | FR4 | UC4 | 3 | It4 | Offers to pilgrims management |
@@ -92,7 +92,7 @@ In addition, we have maped the UCs to iteration, and determined which of those i
 
 PILIGRIMS
 | REC | UC | DEFINITION | PRIORITY | REQS | ANALYSIS | DESING | IMPLEMENTATION | TESTING |
-| -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| :--: | :--: | :--: | :--:| :--: | :--: | :--: | :--: | :--: |
 | FR1 | UC1 | Login | 1 | 2 | 2 | 3 | 3 | 1 |
 | FR5 | UC5 | Route Planning Management | 2 | 5 | 4 | 12 | 20 | 22 | 5 |
 | FR6 | UC6 | Current position information | 3 | 2 | 3 | 15 | 18 | 8 |
