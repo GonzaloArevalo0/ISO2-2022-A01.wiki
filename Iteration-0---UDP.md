@@ -78,6 +78,7 @@ In addition, we have maped the UCs to iteration, and determined which of those i
 
 | INCEPTION | ELABORATION | CONSTRUCTION | TRANSITION |
 | --- | --- | --- | --- |
-| It0 | It1, It2, It5 | It3,It4,It6,It7,It8,It9 | It10 |
+| It0 | It1, It2, It5 | It3, It4, It6, It7, It8, It9 | It10 |
+
 
   
