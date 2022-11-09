@@ -26,7 +26,7 @@ _4. FUNCTIONAL REQUIREMENTS_
 We discussed about all the functions described in the statement and transformed them into functional requirements. We also explained on what did we based our decisions to make the [functional requirements](Iteration-0---UDP#2-functional-requirements).
 
 
-# MEETING #1 (09/11/2022)
+# MEETING #2 (09/11/2022)
 
 ```
 1. Planning of the project
