@@ -55,3 +55,9 @@ For a better understanding of the functional requirements presented, we decided 
 
 `FR9` as it name says, a login will be implemented to establish the different type of users described before. Credentials will be needed to access the platform.
 
+
+P1: Login
+P2: Business profile management and route planning management
+P3: Current position info and offers to pilgrims management.
+P4: Comment sections and blog management
+P5: Consult statistics
