@@ -60,6 +60,7 @@ For a better understanding of the functional requirements presented, we decided 
 
 
 | FR# | UC | PRIORITY | ITERATION | DEFINITION |
+| --- | --- | --- | --- | --- |
 | FR1 | UC1 | 1 | It1 | Login |
 | FR3 | UC2 | 4 | It2 | Bussiness profile management  |
 | FR4 | UC3 | 3 | It2 | Bussiness comment section management |
