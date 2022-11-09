@@ -1,5 +1,3 @@
-![](C:\Users\alexs\OneDrive - Universidad de Castilla-La Mancha\Imágenes\Saved Pictures)
-
 # Welcome to the ISO2-2022-A01 wiki!
 
 We are a team of 6 people composed by:
