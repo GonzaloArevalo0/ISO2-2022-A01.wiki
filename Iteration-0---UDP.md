@@ -91,8 +91,14 @@ In addition, we have maped the UCs to iteration, and determined which of those i
 # 4. TIME ESTIMATION
 
 PILIGRIMS
-| REC | UC | DEFINITION | PRIORITY | REQS | ANALYSIS | DESING | IMPLEMENTATION | TESTING
+| REC | UC | DEFINITION | PRIORITY | REQS | ANALYSIS | DESING | IMPLEMENTATION | TESTING |
 | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-| 
+| FR1 | UC1 | Login | 1 | 2 | 2 | 3 | 3 | 1 |
+| FR5 | UC5 | Route Planning Management | 2 | 5 | 4 | 12 | 20 | 22 | 5 |
+| FR6 | UC6 | Current position information | 3 | 2 | 3 | 15 | 18 | 8 |
+| FR7 | UC7 | Route blog administration | 4 | 2 | 3 | 4 | 8 | 5 |
+| FR8 | UC8 | Pilgrims comment section management | 4 | 3 | 2 | 5 | 8 | 3 |
+
+
 
 
