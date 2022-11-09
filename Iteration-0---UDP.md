@@ -71,8 +71,3 @@ For a better understanding of the functional requirements presented, we decided 
 | FR8 | UC8 | 4 | It8 | Pilgrims comment section management |
 | FR9 | UC9 | 5 | It9 | Consult Statistics |
   
-P1: Login
-P2: Business profile management and route planning management
-P3: Current position info and offers to pilgrims management.
-P4: Comment sections and blog management
-P5: Consult statistics
