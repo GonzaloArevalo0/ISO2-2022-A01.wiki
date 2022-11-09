@@ -86,6 +86,7 @@ In addition, we have maped the UCs to iteration, and determined which of those i
 ![](https://github.com/GonzaloArevalo0/ISO2-2022-A01/blob/documentation/wikiPhotos/UCBusinessOwner.PNG)
 ![](https://github.com/GonzaloArevalo0/ISO2-2022-A01/blob/documentation/wikiPhotos/UCPilgrim.PNG)
 ![](https://github.com/GonzaloArevalo0/ISO2-2022-A01/blob/documentation/wikiPhotos/UCAppOwner.PNG)
+![](https://github.com/GonzaloArevalo0/ISO2-2022-A01/blob/documentation/wikiPhotos/UCServerApp.PNG)
 
 
 # 4. TIME ESTIMATION
