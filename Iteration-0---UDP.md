@@ -28,6 +28,9 @@ Pilgrims:
 Application owners:
 * FR8. Consult statistics
 
+All users:
+* FR9. Login
+
 **2.1. FUNCTIONAL REQUIREMENTS EXPLANATION:**
 
 For a better understanding of the functional requirements presented, we decided to explain what function every FR is including.
@@ -48,5 +51,7 @@ For a better understanding of the functional requirements presented, we decided 
 
 `FR7` seeks to pilgrims can comment the different bussinesses included in the application. 
 
-`FR8` includes that managers of the application can check some statistics such as the number of bussiness, number of pilgrims users, number of pilgrims reviews and marks and analysis of pilgrims route in order to recommend a new one.   
+`FR8` includes that managers of the application can check some statistics such as the number of bussiness, number of pilgrims users, number of pilgrims reviews and marks and analysis of pilgrims route in order to recommend a new one.
+
+`FR9` as it name says, a login will be implemented to establish the different type of users described before. Credentials will be needed to access the platform.
 
