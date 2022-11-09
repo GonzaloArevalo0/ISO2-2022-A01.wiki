@@ -114,6 +114,17 @@ In order to calculate the estimated time for each of the disciplines we have bas
 | FR1 | UC1 | Login | 1 | 2 | 2 | 3 | 3 | 1 |
 | FR9 | UC9 | Consult Statistics | 5 | 3 | 6 | 13 | 17 | 2 | 6 |
 
-
+*SERVER APPLICATION*
+| REC | UC | DEFINITION | PRIORITY | REQS | ANALYSIS | DESING | IMPLEMENTATION | TESTING | 
+| :--: | :--: | :--: | :--:| :--: | :--: | :--: | :--: | :--: | 
+| FR1 | UC1 | Login | 1 | 1 | 3 | 4 | 2 | 1 | 
+| FR2 | UC2 | Bussiness profile management | 2 | 3 | 4 | 16 | 18 | 22 | 6 | 
+| FR3 | UC3 | Bussiness comment section management | 4 | 7 | 9 | 16 | 14 | 15 | 5 |   
+| FR4 | UC4 | Offers to pilgrims management | 3 | 7 | 8 | 14 | 28 | 32 | 8 | 
+| FR5 | UC5 | Route Planning Management | 2 | 5 | 3 | 15 | 20 | 14 | 5 | 
+| FR6 | UC6 | Current position information | 3 | 2 | 5 | 1 | 18 | 8 | 
+| FR7 | UC7 | Route blog administration | 4 | 3 | 2 | 6 | 5 | 4 | 
+| FR8 | UC8 | Pilgrims comment section management | 4 | 5 | 8 | 16 | 20 | 8 | 
+| FR9 | UC9 | Consult Statistics | 5 | 4 | 3 | 17 | 19 | 25 | 8 | 
 
 
