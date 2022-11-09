@@ -1,4 +1,4 @@
-# MEETING #0 (18/10/2022)
+# MEETING #1 (18/10/2022)
 
 An hour and a half of meeting in order to make sure everyone understands the project, the organization of the team groups and a draft of the functional requirements we caught from the project.
 
