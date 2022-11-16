@@ -39,7 +39,7 @@ For a better understanding of the functional requirements presented, we decided 
 
 `FR1` as it name says, a login will be implemented to establish the different type of users described before. Credentials will be needed to access the platform.
 
-`FR2` allows the bussines owners to add, edit, delete, display every detail about their bussiness
+`FR2` allows the business owners to add, edit, delete, display every detail about their business
 
 `FR3` let the owners read and answer to pilgrims comments
 
@@ -53,9 +53,9 @@ For a better understanding of the functional requirements presented, we decided 
 
  `FR7` will represent the action of creating a blog, from the pilgrim side, based on his experience along the route (photos, reviews of resources...).
 
-`FR8` seeks to pilgrims can comment the different bussinesses included in the application. 
+`FR8` seeks to pilgrims can comment the different businesses included in the application. 
 
-`FR9` includes that managers of the application can check some statistics such as the number of bussiness, number of pilgrims users, number of pilgrims reviews and marks and analysis of pilgrims route in order to recommend a new one.
+`FR9` includes that managers of the application can check some statistics such as the number of business, number of pilgrims users, number of pilgrims reviews and marks and analysis of pilgrims route in order to recommend a new one.
 
 
 To continue, we map the Functional Requirements to the Use Cases (UCs) and prioritize UC considering the criteria of giving more priority to the basic management of the information and less to the complementary services. Finally, we map UCs to iterations, considering the milestones of each stage
@@ -64,8 +64,8 @@ To continue, we map the Functional Requirements to the Use Cases (UCs) and prior
 | FR# | UC | PRIORITY | ITERATION | DEFINITION |
 | :---: | :---: | :---: | :---: | :---: |
 | FR1 | UC1 | 1 | It1 | Login |
-| FR2 | UC2 | 2 | It2 | Bussiness profile management  |
-| FR3 | UC3 | 4 | It6 | Bussiness comment section management |
+| FR2 | UC2 | 2 | It2 | Business profile management  |
+| FR3 | UC3 | 4 | It6 | Business comment section management |
 | FR4 | UC4 | 3 | It4 | Offers to pilgrims management |
 | FR5 | UC5 | 2 | It3 | Route Planning Management |
 | FR6 | UC6 | 3 | It5 | Current position information |
@@ -74,7 +74,7 @@ To continue, we map the Functional Requirements to the Use Cases (UCs) and prior
 | FR9 | UC9 | 5 | It9 | Consult Statistics |
 
 
-In addition, we have maped the UCs to iteration, and determined which of those iterations belong to each cycle of UDP. The It0 has been realized in  the inception phase where we defined the life cycle goals. In the elaboration phase, we determined the system architecture baseline, here we have included It1, It2, It5. In the construction phase, we included the iterations that corresponds to the initial working capability: It3,It4,It6,It7,It8,It9. And in transition phase, we included one last iteration for product delivery It10.  
+In addition, we have mapped the UCs to iteration, and determined which of those iterations belong to each cycle of UDP. The It0 has been realized in  the inception phase where we defined the life cycle goals. In the elaboration phase, we determined the system architecture baseline, here we have included It1, It2, It5. In the construction phase, we included the iterations that corresponds to the initial working capability: It3,It4,It6,It7,It8,It9. And in transition phase, we included one last iteration for product delivery It10.  
 
 | INCEPTION | ELABORATION | CONSTRUCTION | TRANSITION |
 | --- | --- | --- | --- |
@@ -105,8 +105,8 @@ In order to calculate the estimated time for each of the disciplines we have bas
 | REC | UC | DEFINITION | PRIORITY | REQS | ANALYSIS | DESING | IMPLEMENTATION | TESTING
 | :--: | :--: | -- | :--: | :--: | :--: | :--: | :--: | :--: |
 | FR1 | UC1 | Login | 1 | 2 | 3 | 2 | 2 | 1 | 
-| FR2 | UC2 | Bussiness profile managent  | 2 | 4 | 5 | 11 | 7 | 4 | 
-| FR3 | UC3 | Bussiness comment section management  | 4 | 6 | 2 | 8 | 5 | 3 | 
+| FR2 | UC2 | Business profile management  | 2 | 4 | 5 | 11 | 7 | 4 | 
+| FR3 | UC3 | Business comment section management  | 4 | 6 | 2 | 8 | 5 | 3 | 
 | FR4 | UC4 | Offers to pilgrims management  | 3 | 7 | 5 | 6 | 10 | 4 | 
 
 *APPLICATION OWNER*
@@ -119,8 +119,8 @@ In order to calculate the estimated time for each of the disciplines we have bas
 | REC | UC | DEFINITION | PRIORITY | REQS | ANALYSIS | DESING | IMPLEMENTATION | TESTING | 
 | :--: | :--: | :--: | :--:| :--: | :--: | :--: | :--: | :--: | 
 | FR1 | UC1 | Login | 1 | 1 | 3 | 4 | 2 | 1 | 
-| FR2 | UC2 | Bussiness profile management | 2 | 3 | 4 | 16 | 18 | 22 | 6 | 
-| FR3 | UC3 | Bussiness comment section management | 4 | 7 | 9 | 16 | 14 | 15 | 5 |   
+| FR2 | UC2 | Business profile management | 2 | 3 | 4 | 16 | 18 | 22 | 6 | 
+| FR3 | UC3 | Business comment section management | 4 | 7 | 9 | 16 | 14 | 15 | 5 |   
 | FR4 | UC4 | Offers to pilgrims management | 3 | 7 | 8 | 14 | 28 | 32 | 8 | 
 | FR5 | UC5 | Route Planning Management | 2 | 5 | 3 | 15 | 20 | 14 | 5 | 
 | FR6 | UC6 | Current position information | 3 | 2 | 5 | 1 | 18 | 8 | 
@@ -128,4 +128,5 @@ In order to calculate the estimated time for each of the disciplines we have bas
 | FR8 | UC8 | Pilgrims comment section management | 4 | 5 | 8 | 16 | 20 | 8 | 
 | FR9 | UC9 | Consult Statistics | 5 | 4 | 3 | 17 | 19 | 25 | 8 | 
 
-
+*IMPORTANT NOTES*
+After consultation about state of the work, we were allowed to continue project with part of our applications. We decided to  omit Pilgrim client for the rest of the project in order to have more time to focus on the most important part and improve quality of work.
