@@ -96,37 +96,37 @@ In order to calculate the estimated time for each of the disciplines we have bas
 | REC | UC | DEFINITION | PRIORITY | REQS | ANALYSIS | DESING | IMPLEMENTATION | TESTING |
 | :--: | :--: | -- | :--:| :--: | :--: | :--: | :--: | :--: |
 | FR1 | UC1 | Login | 1 | 2 | 2 | 3 | 3 | 1 |
-| FR5 | UC5 | Route Planning Management | 2 | 5 | 4 | 12 | 20 | 22 | 5 |
-| FR6 | UC6 | Current position information | 3 | 2 | 3 | 15 | 18 | 8 |
-| FR7 | UC7 | Route blog administration | 4 | 2 | 3 | 4 | 8 | 5 |
-| FR8 | UC8 | Pilgrims comment section management | 4 | 3 | 2 | 5 | 8 | 3 |
+| FR5 | UC5 | Route Planning Management | 2 | 4 | 4 | 6 | 7 | 1 |
+| FR6 | UC6 | Current position information | 2 | 2 | 5 | 8 | 3 | 1 |
+| FR7 | UC7 | Route blog administration | 4 | 3 | 5 | 4 | 2 | 2 |
+| FR8 | UC8 | Pilgrims comment section management | 4 | 3 | 2 | 4 | 2 | 1 |
 
 *BUSINESS OWNER*
 | REC | UC | DEFINITION | PRIORITY | REQS | ANALYSIS | DESING | IMPLEMENTATION | TESTING
 | :--: | :--: | -- | :--: | :--: | :--: | :--: | :--: | :--: |
 | FR1 | UC1 | Login | 1 | 2 | 3 | 2 | 2 | 1 | 
-| FR2 | UC2 | Business profile management  | 2 | 4 | 5 | 11 | 7 | 4 | 
-| FR3 | UC3 | Business comment section management  | 4 | 6 | 2 | 8 | 5 | 3 | 
-| FR4 | UC4 | Offers to pilgrims management  | 3 | 7 | 5 | 6 | 10 | 4 | 
+| FR2 | UC2 | Business profile management  | 2 | 3 | 2 | 4 | 1 | 1 | 
+| FR3 | UC3 | Business comment section management  | 4 | 1 | 7 | 6 | 6 | 1 | 
+| FR4 | UC4 | Offers to pilgrims management  | 3 | 3 | 3 | 6 | 7 | 1 | 
 
 *APPLICATION OWNER*
 | REC | UC | DEFINITION | PRIORITY | REQS | ANALYSIS | DESING | IMPLEMENTATION | TESTING |
 | :--: | :--: | -- | :--:| :--: | :--: | :--: | :--: | :--: |
 | FR1 | UC1 | Login | 1 | 2 | 2 | 3 | 3 | 1 |
-| FR9 | UC9 | Consult Statistics | 5 | 3 | 6 | 13 | 17 | 2 | 6 |
+| FR9 | UC9 | Consult Statistics | 5 | 3 | 6 | 3 | 4 | 1 | 
 
 *SERVER APPLICATION*
 | REC | UC | DEFINITION | PRIORITY | REQS | ANALYSIS | DESING | IMPLEMENTATION | TESTING | 
 | :--: | :--: | :--: | :--:| :--: | :--: | :--: | :--: | :--: | 
 | FR1 | UC1 | Login | 1 | 1 | 3 | 4 | 2 | 1 | 
-| FR2 | UC2 | Business profile management | 2 | 3 | 4 | 16 | 18 | 22 | 6 | 
-| FR3 | UC3 | Business comment section management | 4 | 7 | 9 | 16 | 14 | 15 | 5 |   
-| FR4 | UC4 | Offers to pilgrims management | 3 | 7 | 8 | 14 | 28 | 32 | 8 | 
-| FR5 | UC5 | Route Planning Management | 2 | 5 | 3 | 15 | 20 | 14 | 5 | 
-| FR6 | UC6 | Current position information | 3 | 2 | 5 | 1 | 18 | 8 | 
-| FR7 | UC7 | Route blog administration | 4 | 3 | 2 | 6 | 5 | 4 | 
-| FR8 | UC8 | Pilgrims comment section management | 4 | 5 | 8 | 16 | 20 | 8 | 
-| FR9 | UC9 | Consult Statistics | 5 | 4 | 3 | 17 | 19 | 25 | 8 | 
+| FR2 | UC2 | Business profile management | 2 | 2 | 6 | 9 | 7 | 1 |  
+| FR3 | UC3 | Business comment section management | 4 | 3 | 1 | 5 | 3 | 1 | 1 |   
+| FR4 | UC4 | Offers to pilgrims management | 3 | 4 | 5 | 4 | 2 | 1 |  
+| FR5 | UC5 | Route Planning Management | 2 | 2 | 3 | 5 | 3 | 2 |  
+| FR6 | UC6 | Current position information | 3 | 4 | 3 | 4 | 5 | 2 | 
+| FR7 | UC7 | Route blog administration | 4 | 4 | 3 | 5 | 6 | 1 | 
+| FR8 | UC8 | Pilgrims comment section management | 4 | 2 | 6 | 3 | 4 | 2 | 
+| FR9 | UC9 | Consult Statistics | 5 | 3 | 1 | 7 | 3 | 1 | 
 
 # 5. IMPORTANT CONSIDERATIONS
 Capturing the functional requirements of the project statement, we realized we could give the project a client-server point of view. The client parts, by its nature, will require less time. However, the server part will take us more time as all processing and operations of the data are managed here. As described in the functional requirements, we will consider as 1 an use case including client and server point of view. For example, for the login part in iteration 1, we are going to develop it for the business owner client, application owner and server point of view as a whole.
