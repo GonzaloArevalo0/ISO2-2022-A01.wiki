@@ -128,7 +128,11 @@ In order to calculate the estimated time for each of the disciplines we have bas
 | FR8 | UC8 | Pilgrims comment section management | 4 | 2 | 6 | 3 | 4 | 2 | 
 | FR9 | UC9 | Consult Statistics | 5 | 3 | 1 | 7 | 3 | 1 | 
 
-# 5. IMPORTANT CONSIDERATIONS
+# 5. PLANNING CALENDAR
+
+![](https://github.com/GonzaloArevalo0/ISO2-2022-A01/blob/documentation/wikiPhotos/planning_schedule.PNG)
+
+# 6. IMPORTANT CONSIDERATIONS
 Capturing the functional requirements of the project statement, we realized we could give the project a client-server point of view. The client parts, by its nature, will require less time. However, the server part will take us more time as all processing and operations of the data are managed here. As described in the functional requirements, we will consider as 1 an use case including client and server point of view. For example, for the login part in iteration 1, we are going to develop it for the business owner client, application owner and server point of view as a whole.
 
 After consultation about state of the work, we were allowed to continue project with a part of our described applications. We decided to  omit Pilgrim_client for the rest of the project in order to have more time to focus on the most important part and improve quality of work. 
