@@ -1,10 +1,10 @@
 # 1. TEAM GROUPS 
 
 We decided to divide our team in 3 couples. We will try to share all roles depending on the iteration in order to get everyone to experience every role. 
-One person of the couple will upload and update the designated part and will correspond as work done for the couple. The couples are:
-* Gonzalo Arévalo and Gonzalo Gómez
+One person of the couple will upload and update the designated part and will correspond as work done for the couple (changed in meeting 3 with the departure of Furkan) The couples are:
+* Gonzalo Gómez
 * Lucía de Ancos and Alejandro Sánchez
-* Furkan and Jakub Konieczny
+* Gonzalo Arévalo and Jakub Konieczny
 
 In order to organize our project we decided to assing the following to the different roles:
 * _Secretary_: In charge of documentation.
