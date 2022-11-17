@@ -49,3 +49,38 @@ We made a [time estimation](https://github.com/GonzaloArevalo0/ISO2-2022-A01/wik
 _1.3 USE CASE DIAGRAM_
 
 As the statement said, we mapped functional requirements and use cases as 1:1. We also developed the [use case diagram](https://github.com/GonzaloArevalo0/ISO2-2022-A01/wiki/Iteration-0---UDP#3-use-case-diagrams) from a client-server point of view.
+
+# MEETING #3 (16/11/2022)
+
+A 2 hours meeting to keep on with the planning and make some considerations about the applications we are going to develop. Also Furkan parted ways with us. This is one of the most important meeting so far because we made decisions that will significantly affect the overall project.
+
+**PLANNING FOR THIS MEETING:**
+
+```
+1. Calendar of the planning
+2. Application considerations
+3. Quality
+4. Configuration plan
+5. A member left the project
+```
+_1. CALENDAR OF THE PLANNING_
+
+We decided to create a calendar according to the time estimation developed last meeting. This CALENDAR will fit the amount of hours calculated from the time estimation of the applications to be developed, with the 40 workable hours in a week (agreed in the contract with human resources).
+
+So from now, we will create all the issues corresponding to all different tasks of the iterations assigned. We will have a tag to indicate whether the issue corresponds to an iteration or to a general project issue. This will be explained in CONFIGURATION PLAN.
+
+_2. APPLICATION CONSIDERATIONS_ 
+
+This is one of the most important considerations of the project. As a team decision, agreed with the boss, we are going to develop only 3 out of 4 applications described in functional requirements and USE CASE DIAGRAM. We decided to discard Pilgrim_client and focus on the rest. This decision is better explained in IMPORTANT CONSIDERATIONS.
+
+_3. QUALITY_
+
+We decided which quality characteristics we will try to fit in our project. This part is better developed in QUALITY.
+
+_4. CONFIGURATION PLAN
+
+For the configuration plan of our project we decided in this meeting how the VERSIONING is going to be and also how are we going to organize the git BRANCHES. 
+
+_5. A MEMBER LEFT THE PROJECT_
+
+Sadly, we had to part ways with Furkan as he decided to leave the project. For this reason we re-created the WORKING GROUPS and adapted them to amount of work to be done in the future.
