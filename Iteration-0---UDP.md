@@ -131,6 +131,7 @@ In order to calculate the estimated time for each of the disciplines we have bas
 # 5. PLANNING CALENDAR
 
 ![](https://github.com/GonzaloArevalo0/ISO2-2022-A01/blob/documentation/wikiPhotos/planning_schedule.PNG)
+[Download link](https://github.com/GonzaloArevalo0/ISO2-2022-A01/blob/documentation/planning_schedule.xlsx) for a better quality.
 
 # 6. IMPORTANT CONSIDERATIONS
 Capturing the functional requirements of the project statement, we realized we could give the project a client-server point of view. The client parts, by its nature, will require less time. However, the server part will take us more time as all processing and operations of the data are managed here. As described in the functional requirements, we will consider as 1 an use case including client and server point of view. For example, for the login part in iteration 1, we are going to develop it for the business owner client, application owner and server point of view as a whole.
