@@ -65,10 +65,10 @@ To continue, we map the Functional Requirements to the Use Cases (UCs) and prior
 | :---: | :---: | :---: | :---: | :---: |
 | FR1 | UC1 | 1 | It1 | Login |
 | FR2 | UC2 | 2 | It2 | Business profile management  |
-| FR3 | UC3 | 4 | It6 | Business comment section management |
-| FR4 | UC4 | 3 | It4 | Offers to pilgrims management |
 | FR5 | UC5 | 2 | It3 | Route Planning Management |
+| FR4 | UC4 | 3 | It4 | Offers to pilgrims management |
 | FR6 | UC6 | 3 | It5 | Current position information |
+| FR3 | UC3 | 4 | It6 | Business comment section management |
 | FR7 | UC7 | 4 | It7 | Route blog administration |
 | FR8 | UC8 | 4 | It8 | Pilgrims comment section management |
 | FR9 | UC9 | 5 | It9 | Consult Statistics |
