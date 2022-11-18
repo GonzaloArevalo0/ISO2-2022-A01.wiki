@@ -88,10 +88,14 @@ In addition, we have mapped the UCs to iteration, and determined which of those 
 ![](https://github.com/GonzaloArevalo0/ISO2-2022-A01/blob/documentation/wikiPhotos/UCAppOwner.PNG)
 ![](https://github.com/GonzaloArevalo0/ISO2-2022-A01/blob/documentation/wikiPhotos/UCServerApp.PNG)
 
+# 4. IMPORTANT CONSIDERATIONS
+Capturing the functional requirements of the project statement, we realized we could give the project a client-server point of view. The client parts, by its nature, will require less time. However, the server part will take us more time as all processing and operations of the data are managed here. As described in the functional requirements, we will consider as 1 an use case including client and server point of view. For example, for the login part in iteration 1, we are going to develop it for the business owner client, application owner and server point of view as a whole.
 
-# 4. TIME ESTIMATION
+After consultation about state of the work, we were allowed to continue project with a part of our described applications. We decided to  omit Pilgrim_client for the rest of the project in order to have more time to focus on the most important part and improve quality of work. 
+
+# 5. TIME ESTIMATION
 In order to calculate the estimated time for each of the disciplines we have based ourselves on the estimated effort in hours between the client and the server. This time estimation is justified by other project experiences.  The time of the disciplines corresponds to the effort made by the couple as we have worked in this way. We also take into account the use of the springs made.
-
+<!---
 *PILGRIMS*
 | REC | UC | DEFINITION | PRIORITY | REQS | ANALYSIS | DESING | IMPLEMENTATION | TESTING |
 | :--: | :--: | -- | :--:| :--: | :--: | :--: | :--: | :--: |
@@ -100,7 +104,7 @@ In order to calculate the estimated time for each of the disciplines we have bas
 | FR6 | UC6 | Current position information | 2 | 2 | 5 | 8 | 3 | 1 |
 | FR7 | UC7 | Route blog administration | 4 | 3 | 5 | 4 | 2 | 2 |
 | FR8 | UC8 | Pilgrims comment section management | 4 | 3 | 2 | 4 | 2 | 1 |
-
+-->
 *BUSINESS OWNER*
 | REC | UC | DEFINITION | PRIORITY | REQS | ANALYSIS | DESING | IMPLEMENTATION | TESTING
 | :--: | :--: | -- | :--: | :--: | :--: | :--: | :--: | :--: |
@@ -120,7 +124,7 @@ In order to calculate the estimated time for each of the disciplines we have bas
 | :--: | :--: | :--: | :--:| :--: | :--: | :--: | :--: | :--: | 
 | FR1 | UC1 | Login | 1 | 1 | 3 | 4 | 2 | 1 | 
 | FR2 | UC2 | Business profile management | 2 | 2 | 6 | 9 | 7 | 1 |  
-| FR3 | UC3 | Business comment section management | 4 | 3 | 1 | 5 | 3 | 1 | 1 |   
+| FR3 | UC3 | Business comment section management | 4 | 3 | 1 | 5 | 3 | 1 |   
 | FR4 | UC4 | Offers to pilgrims management | 3 | 4 | 5 | 4 | 2 | 1 |  
 | FR5 | UC5 | Route Planning Management | 2 | 2 | 3 | 5 | 3 | 2 |  
 | FR6 | UC6 | Current position information | 3 | 4 | 3 | 4 | 5 | 2 | 
@@ -128,12 +132,22 @@ In order to calculate the estimated time for each of the disciplines we have bas
 | FR8 | UC8 | Pilgrims comment section management | 4 | 2 | 6 | 3 | 4 | 2 | 
 | FR9 | UC9 | Consult Statistics | 5 | 3 | 1 | 7 | 3 | 1 | 
 
-# 5. PLANNING CALENDAR
+*FUNCTIONAL GROUPING*
+| REC | UC | DEFINITION | PRIORITY | REQS | ANALYSIS | DESING | IMPLEMENTATION | TESTING | 
+| :--: | :--: | :--: | :--:| :--: | :--: | :--: | :--: | :--: | 
+| FR1 | UC1 | Login | 3 | 5 | 8 | 9 | 7 | 3 | 
+| FR2 | UC2 | Business profile management | 4 | 5 | 8 | 13 | 8 | 2 |  
+| FR3 | UC3 | Business comment section management | 8 | 4 | 8 | 11 | 9 | 2 |    
+| FR4 | UC4 | Offers to pilgrims management | 6 | 7 | 8 | 10 | 9 | 2 |  
+| FR5 | UC5 | Route Planning Management | 2 | 2 | 3 | 5 | 3 | 2 |  
+| FR6 | UC6 | Current position information | 3 | 4 | 3 | 4 | 5 | 2 | 
+| FR7 | UC7 | Route blog administration | 4 | 4 | 3 | 5 | 6 | 1 | 
+| FR8 | UC8 | Pilgrims comment section management | 4 | 2 | 6 | 3 | 4 | 2 | 
+| FR9 | UC9 | Consult Statistics | 10 | 6 | 7 | 10 | 7 | 2 | 
+
+# 6. PLANNING CALENDAR
 
 ![](https://github.com/GonzaloArevalo0/ISO2-2022-A01/blob/documentation/wikiPhotos/planning_schedule.PNG)
 [Download link](https://github.com/GonzaloArevalo0/ISO2-2022-A01/blob/documentation/planning_schedule.xlsx) for a better quality.
 
-# 6. IMPORTANT CONSIDERATIONS
-Capturing the functional requirements of the project statement, we realized we could give the project a client-server point of view. The client parts, by its nature, will require less time. However, the server part will take us more time as all processing and operations of the data are managed here. As described in the functional requirements, we will consider as 1 an use case including client and server point of view. For example, for the login part in iteration 1, we are going to develop it for the business owner client, application owner and server point of view as a whole.
 
-After consultation about state of the work, we were allowed to continue project with a part of our described applications. We decided to  omit Pilgrim_client for the rest of the project in order to have more time to focus on the most important part and improve quality of work. 
