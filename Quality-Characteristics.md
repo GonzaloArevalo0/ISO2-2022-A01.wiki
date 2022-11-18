@@ -1,4 +1,4 @@
-In this section, we are going to carry on quality model about our project. We discuss in (#Meeting3) some aspects about functional suitability which is an extent to which a product or system provides functions that satisfy implicit or stated needs under certain conditions of use.
+In this section, we are going to carry on quality model about our project. We discuss in [@Meeting3] some aspects about functional suitability which is an extent to which a product or system provides functions that satisfy implicit or stated needs under certain conditions of use.
 
 ### Functional Adequacy
 The functional adequacy extent to which functions facilitate the accomplishment of a specific task and objectives. This quality characteristic is added to our system when we assign priorities to use cases, with this we first complete the functions with highest priority that will facilitate the realization of the ones with less priority.
