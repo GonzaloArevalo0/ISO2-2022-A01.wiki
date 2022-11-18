@@ -135,15 +135,15 @@ In order to calculate the estimated time for each of the disciplines we have bas
 *FUNCTIONAL GROUPING*
 | REC | UC | DEFINITION | PRIORITY | REQS | ANALYSIS | DESING | IMPLEMENTATION | TESTING | 
 | :--: | :--: | :--: | :--:| :--: | :--: | :--: | :--: | :--: | 
-| FR1 | UC1 | Login | 3 | 5 | 8 | 9 | 7 | 3 | 
-| FR2 | UC2 | Business profile management | 4 | 5 | 8 | 13 | 8 | 2 |  
-| FR3 | UC3 | Business comment section management | 8 | 4 | 8 | 11 | 9 | 2 |    
-| FR4 | UC4 | Offers to pilgrims management | 6 | 7 | 8 | 10 | 9 | 2 |  
+| FR1 | UC1 | Login | 1 | 5 | 8 | 9 | 7 | 3 | 
+| FR2 | UC2 | Business profile management | 2 | 5 | 8 | 13 | 8 | 2 |  
+| FR3 | UC3 | Business comment section management | 4 | 4 | 8 | 11 | 9 | 2 |    
+| FR4 | UC4 | Offers to pilgrims management | 3 | 7 | 8 | 10 | 9 | 2 |  
 | FR5 | UC5 | Route Planning Management | 2 | 2 | 3 | 5 | 3 | 2 |  
 | FR6 | UC6 | Current position information | 3 | 4 | 3 | 4 | 5 | 2 | 
 | FR7 | UC7 | Route blog administration | 4 | 4 | 3 | 5 | 6 | 1 | 
 | FR8 | UC8 | Pilgrims comment section management | 4 | 2 | 6 | 3 | 4 | 2 | 
-| FR9 | UC9 | Consult Statistics | 10 | 6 | 7 | 10 | 7 | 2 | 
+| FR9 | UC9 | Consult Statistics | 5 | 6 | 7 | 10 | 7 | 2 | 
 
 # 6. PLANNING CALENDAR
 
