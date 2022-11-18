@@ -1,5 +1,21 @@
+Iteration 1 corresponds to UC1 and FR1. The system must be able to log users in, validate their credentials, and initialize the environment based on the user logged in since they have been characterized as "Login" operations.
+
 # 1. REQUIREMENTS
+Done by Jakub and Gonzalo (16th November)
+
+We found that the two client systems and the server system were implied for the requirement phase. Depending on who is logging in, we identified two potential actors: the business owner and the application owner (we will called them "user" before they get logged).
+
+The user must be able to:
+* Register
+* Login
+* Validate its credentials
+
+
 # 2. ANALYSIS
+Done by Jakub and Gonzalo (18th November)
+
+For analysis part we made a Static Class Diagram of a Analysis Model:
+
 # 3. DESIGN
 # 4. IMPLEMENTATION
 # 5. TESTING
