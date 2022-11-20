@@ -133,6 +133,7 @@ In order to calculate the estimated time for each of the disciplines we have bas
 | FR9 | UC9 | Consult Statistics | 5 | 3 | 1 | 7 | 3 | 1 | 
 
 *FUNCTIONAL GROUPING*
+
 | REC | UC | DEFINITION | PRIORITY | REQS | ANALYSIS | DESING | IMPLEMENTATION | TESTING | 
 | :--: | :--: | :--: | :--:| :--: | :--: | :--: | :--: | :--: | 
 | FR1 | UC1 | Login | 1 | 5 | 8 | 9 | 7 | 3 | 
@@ -145,9 +146,18 @@ In order to calculate the estimated time for each of the disciplines we have bas
 | FR8 | UC8 | Pilgrims comment section management | 4 | 2 | 6 | 3 | 4 | 2 | 
 | FR9 | UC9 | Consult Statistics | 5 | 6 | 7 | 10 | 7 | 2 | 
 
+Total number of time need to finish iterations is estimated for 239 hours. In order to reduce overall time and cost we decided to work in parallel. We split our team into 3 groups.
+
+
 # 6. PLANNING CALENDAR
 
-![](https://github.com/GonzaloArevalo0/ISO2-2022-A01/blob/documentation/wikiPhotos/planning_schedule.PNG)
+![](https://github.com/GonzaloArevalo0/ISO2-2022-A01/blob/documentation/wikiPhotos/planning_schedule.png)
 [Download link](https://github.com/GonzaloArevalo0/ISO2-2022-A01/blob/documentation/planning_schedule.xlsx) for a better quality.
 
+
+We estimate that we end iterations until 9th of December. We planed to make alpha release on 12th of December and a final release on 16th of December. 
+
+# 7. BUDGET
+
+Each working hour of each member of a team costs 20€. We also assume that we will no have any other additional expenses. The final cost of a project is estimated at 4780€ (239h * 20€)
 
