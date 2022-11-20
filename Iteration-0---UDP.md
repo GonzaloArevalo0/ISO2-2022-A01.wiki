@@ -95,7 +95,7 @@ After consultation about state of the work, we were allowed to continue project 
 
 # 5. TIME ESTIMATION
 In order to calculate the estimated time for each of the disciplines we have based ourselves on the estimated effort in hours between the client and the server. This time estimation is justified by other project experiences.  The time of the disciplines corresponds to the effort made by the couple as we have worked in this way. We also take into account the use of the springs made.
-
+<!---
 *PILGRIMS*
 | REC | UC | DEFINITION | PRIORITY | REQS | ANALYSIS | DESING | IMPLEMENTATION | TESTING |
 | :--: | :--: | -- | :--:| :--: | :--: | :--: | :--: | :--: |
@@ -104,7 +104,7 @@ In order to calculate the estimated time for each of the disciplines we have bas
 | FR6 | UC6 | Current position information | 2 | 2 | 5 | 8 | 3 | 1 |
 | FR7 | UC7 | Route blog administration | 4 | 3 | 5 | 4 | 2 | 2 |
 | FR8 | UC8 | Pilgrims comment section management | 4 | 3 | 2 | 4 | 2 | 1 |
-
+-->
 *BUSINESS OWNER*
 | REC | UC | DEFINITION | PRIORITY | REQS | ANALYSIS | DESING | IMPLEMENTATION | TESTING
 | :--: | :--: | -- | :--: | :--: | :--: | :--: | :--: | :--: |
@@ -133,6 +133,8 @@ In order to calculate the estimated time for each of the disciplines we have bas
 | FR9 | UC9 | Consult Statistics | 5 | 3 | 1 | 7 | 3 | 1 | 
 
 *FUNCTIONAL GROUPING*
+
+For functional grouping we grouped corresponding use cases from server application and  owner or business owner applications.
 
 | REC | UC | DEFINITION | PRIORITY | REQS | ANALYSIS | DESING | IMPLEMENTATION | TESTING | 
 | :--: | :--: | :--: | :--:| :--: | :--: | :--: | :--: | :--: | 
