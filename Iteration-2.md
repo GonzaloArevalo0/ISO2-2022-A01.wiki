@@ -1,5 +1,26 @@
+Iteration 2 corresponds to UC2 and FR2 "Business profile management".
+
 # 1. REQUIREMENTS
+Done by Jakub and Gonzalo (21th November)
+
+The business owner is a user that wants to offer services for pilgrims. 
+
+The business owners must be able to:
+* Add their businesses
+* Edit and delete information about them
+* Display details about their business
+
+To add new offing for pilgrims business owner will need to provide an information about:
+*  Name of a business 
+*  Type of a business (hotel, restaurant, …)
+*  Address 
+*  Description
+
 # 2. ANALYSIS
+Done by Jakub and Gonzalo (22th November)
+
+For analysis part we made a Static Class Diagram of a Analysis Model:
+
 # 3. DESIGN
 # 4. IMPLEMENTATION
 # 5. TESTING
