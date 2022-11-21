@@ -65,22 +65,22 @@ A 2 hours meeting to keep on with the planning and make some considerations abou
 ```
 _1. CALENDAR OF THE PLANNING_
 
-We decided to create a calendar according to the time estimation developed last meeting. This CALENDAR will fit the amount of hours calculated from the time estimation of the applications to be developed, with the 40 workable hours in a week (agreed in the contract with human resources).
+We decided to create a calendar according to the time estimation developed last meeting. This [calendar](https://github.com/GonzaloArevalo0/ISO2-2022-A01/wiki/Iteration-0---UDP#6-planning-calendar) will fit the amount of hours calculated from the time estimation of the applications to be developed, with the 40 workable hours in a week (agreed in the contract with human resources).
 
-So from now, we will create all the issues corresponding to all different tasks of the iterations assigned. We will have a tag to indicate whether the issue corresponds to an iteration or to a general project issue. This will be explained in CONFIGURATION PLAN.
+So from now, we will create all the issues corresponding to all different tasks of the iterations assigned. We will have a tag to indicate whether the issue corresponds to an iteration or to a general project issue. This will be explained in [configuration plan](https://github.com/GonzaloArevalo0/ISO2-2022-A01/wiki/Configuration-plan).
 
 _2. APPLICATION CONSIDERATIONS_ 
 
-This is one of the most important considerations of the project. As a team decision, agreed with the boss, we are going to develop only 3 out of 4 applications described in functional requirements and USE CASE DIAGRAM. We decided to discard Pilgrim_client and focus on the rest. This decision is better explained in IMPORTANT CONSIDERATIONS.
+This is one of the most important considerations of the project. As a team decision, agreed with the boss, we are going to develop only 3 out of 4 applications described in [functional requirements](https://github.com/GonzaloArevalo0/ISO2-2022-A01/wiki/Iteration-0---UDP#2-functional-requirements) and [use case diagrams](https://github.com/GonzaloArevalo0/ISO2-2022-A01/wiki/Iteration-0---UDP#3-use-case-diagrams). We decided to discard Pilgrim_client and focus on the rest. This decision is better explained in [important considerations](https://github.com/GonzaloArevalo0/ISO2-2022-A01/wiki/Iteration-0---UDP#4-important-considerations).
 
 _3. QUALITY_
 
-We decided which quality characteristics we will try to fit in our project. This part is better developed in QUALITY.
+We decided which quality characteristics we will try to fit in our project. This part is better developed in [quality characteristics](https://github.com/GonzaloArevalo0/ISO2-2022-A01/wiki/Quality-Characteristics).
 
 _4. CONFIGURATION PLAN
 
-For the configuration plan of our project we decided in this meeting how the VERSIONING is going to be and also how are we going to organize the git BRANCHES. 
+For the configuration plan of our project we decided in this meeting how the [versioning](https://github.com/GonzaloArevalo0/ISO2-2022-A01/wiki/Configuration-plan#3-versioning) is going to be and also how are we going to organize the [git branches](https://github.com/GonzaloArevalo0/ISO2-2022-A01/wiki/Configuration-plan#2-branches-definition). Also how are the [issues](https://github.com/GonzaloArevalo0/ISO2-2022-A01/wiki/Configuration-plan#1-issues-management) going to be managed for a better track of the project workflow.
 
 _5. A MEMBER LEFT THE PROJECT_
 
-Sadly, we had to part ways with Furkan as he decided to leave the project. For this reason we re-created the WORKING GROUPS and adapted them to amount of work to be done in the future.
+Sadly, we had to part ways with Furkan as he decided to leave the project. For this reason we re-created the [working groups](https://github.com/GonzaloArevalo0/ISO2-2022-A01/wiki/Iteration-0---UDP#1-team-groups) and adapted them to the amount of work to be done in the future.
