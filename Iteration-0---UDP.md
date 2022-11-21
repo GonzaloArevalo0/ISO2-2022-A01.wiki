@@ -74,11 +74,11 @@ To continue, we map the Functional Requirements to the Use Cases (UCs) and prior
 | FR9 | UC9 | 5 | It9 | Consult Statistics |
 
 
-In addition, we have mapped the UCs to iteration, and determined which of those iterations belong to each cycle of UDP. The It0 has been realized in  the inception phase where we defined the life cycle goals. In the elaboration phase, we determined the system architecture baseline, here we have included It1, It2, It5. In the construction phase, we included the iterations that corresponds to the initial working capability: It3,It4,It6,It7,It8,It9. And in transition phase, we included one last iteration for product delivery It10.  
+In addition, we have mapped the UCs to iteration, and determined which of those iterations belong to each cycle of UDP. The It0 has been realized in  the inception phase where we defined the life cycle goals. In the elaboration phase, we determined the system architecture baseline, here we have included It1, It2, It3, It5. In the construction phase, we included the iterations that corresponds to the initial working capability: It4,It6,It7,It8,It9. And in transition phase, we included one last iteration for product delivery It10.  
 
 | INCEPTION | ELABORATION | CONSTRUCTION | TRANSITION |
 | --- | --- | --- | --- |
-| It0 | It1, It2, It5 | It3, It4, It6, It7, It8, It9 | It10 |
+| It0 | It1, It2, It3, It5 | It4, It6, It7, It8, It9 | It10 |
 
 
 # 3. USE CASE DIAGRAMS
