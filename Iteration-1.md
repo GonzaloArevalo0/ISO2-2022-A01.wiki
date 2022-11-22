@@ -19,5 +19,11 @@ For analysis part we made a Static Class Diagram of a Analysis Model:
 ![](https://github.com/GonzaloArevalo0/ISO2-2022-A01/blob/documentation/wikiPhotos/IT1Analisys.PNG)
 
 # 3. DESIGN
+Done by Lucía and Alejandro (22nd November)
+
+For design part we made a Static Class Diagram of a Design Model with the presentation, domain and persistence layers:
+
+![](https://github.com/GonzaloArevalo0/ISO2-2022-A01/blob/documentation/wikiPhotos/IT1Design.png)
+
 # 4. IMPLEMENTATION
 # 5. TESTING
