@@ -37,6 +37,7 @@ A 2 hours meeting to organize the planning of the future work and developing the
  1.1 Iterations priorities
  1.2 Time estimation
  1.3 Use case diagram
+ 1.4 Project budget
 ```
 _1.1 ITERATION PRIORITIES_
 
@@ -49,6 +50,10 @@ We made a [time estimation](https://github.com/GonzaloArevalo0/ISO2-2022-A01/wik
 _1.3 USE CASE DIAGRAM_
 
 As the statement said, we mapped functional requirements and use cases as 1:1. We also developed the [use case diagram](https://github.com/GonzaloArevalo0/ISO2-2022-A01/wiki/Iteration-0---UDP#3-use-case-diagrams) from a client-server point of view.
+
+_1.4 PROJECT BUDGET_
+
+We agreed a budget for the project. In this case the boss will pay us 20€ independently of our role, a pretty controversial decision. This calculation is better explained in [budget](https://github.com/GonzaloArevalo0/ISO2-2022-A01/wiki/Iteration-0---UDP#7-budget)
 
 # MEETING #3 (16/11/2022)
 
