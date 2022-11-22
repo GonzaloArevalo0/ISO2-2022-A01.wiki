@@ -72,3 +72,19 @@ In the iteration 8 we add pilgrims comment section management functionality to t
 In the iteration 9 we add the consult statistics functionality to the system, as a result, we increase the minor in 1 unit. Considering we can have erros in implementation, this could lead to the version of the system v.0.9.X, in which those X bug fixes would be performed in the branch “it9-testing”.
 
 Visual paradigm files will follow the same rules described previously and will increment once a new diagram is implemented.
+
+# 4. VPP FILES VERSIONING
+
+Our versioning configuration will follow the common structure of "Major.minor.patch". But for these files we will make a **really important consideration**: 
+* *Major* label will represent the iteration the diagrams belong to. 
+* *Minor* label will only have 2 possible numbers, 1 if an Analysis diagram is added and 2 if a Design diagram is added. 
+* *Patch* label will represent any possible fixed error among the diagrams.
+* Also important to consider that the v0.0.0 is an exception of these versioning rules and will represent the [use case diagrams](https://github.com/GonzaloArevalo0/ISO2-2022-A01/wiki/Iteration-0---UDP#3-use-case-diagrams). 
+
+An example of this versioning rules:
+
+* Analysis diagram of iteration 1: Pilgrimfy-v1.1.0
+
+* Design diagram of iteration 8: Pilgrimfy-v8.2.0
+
+* Fixed error in Design diagram of iteration 2: Pilgrimfy-v2.2.1
