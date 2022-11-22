@@ -89,3 +89,21 @@ For the configuration plan of our project we decided in this meeting how the [ve
 _5. A MEMBER LEFT THE PROJECT_
 
 Sadly, we had to part ways with Furkan as he decided to leave the project. For this reason we re-created the [working groups](https://github.com/GonzaloArevalo0/ISO2-2022-A01/wiki/Iteration-0---UDP#1-team-groups) and adapted them to the amount of work to be done in the future.
+
+# MEETING #4 (22/11/2022)
+
+A 45 minutes meeting to control everyone is going well with their role in each iteration. Also a really important doubt was raised about the versioning of Visual Paradigm files.
+
+**PLANNING FOR THIS MEETING:**
+
+```
+1. Control of the work done
+2. Visual Paradigm files versioning
+```
+_1. CONTROL OF THE WORK DONE_
+
+Everyone explained in a brief way their work so far. Any incident or error was reported but a doubt about Visual Paradigm was raised and solved. This decision is better explained in the next section.
+
+_2. VISUAL PARADIGM FILES VERSIONING_
+
+As we are trying to represent the analysis and design phases with UML diagrams, we were just uploading an image of it in the corresponding part of each iteration. However, we decided to document it in a better way by uploading the Visual Paradigm files in the documentation branch so versioning rules are necesary. This VPP files versiong is developed in [Visual Paradigm files versioning](https://github.com/GonzaloArevalo0/ISO2-2022-A01/wiki/Configuration-plan#4-vpp-files-versioning).
