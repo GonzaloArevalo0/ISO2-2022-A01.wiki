@@ -1,0 +1,28 @@
+Iteration 3 corresponds to UC5 and FR5 "Route Planning Management".
+
+# 1. REQUIREMENTS
+Done by Jakub and Gonzalo (23th November)
+
+The pilgrim should be able to plan their own routes. However, for this UC we are only focusing on the server part. 
+
+The server should be able to process information regarding to:
+* Add new routes
+* Edit and delete information about these routes
+* Display details about their routes
+
+When adding a new route it should have the following characteristics for the server to process it:
+*  Name of the route  
+*  Begin date and end date
+*  List of resources willing to visit
+*  Additional description or comment
+
+# 2. ANALYSIS
+Done by Jakub and Gonzalo (23th November)
+
+For analysis part we made a Static Class Diagram of a Analysis Model:
+
+![](https://github.com/GonzaloArevalo0/ISO2-2022-A01/blob/documentation/wikiPhotos/IT3Analysis.PNG)
+
+# 3. DESIGN
+# 4. IMPLEMENTATION
+# 5. TESTING
