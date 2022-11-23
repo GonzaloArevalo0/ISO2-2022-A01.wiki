@@ -26,4 +26,19 @@ For design part we made a Static Class Diagram of a Design Model with the presen
 ![](https://github.com/GonzaloArevalo0/ISO2-2022-A01/blob/documentation/wikiPhotos/IT1Design.png)
 
 # 4. IMPLEMENTATION
-# 5. TESTING
+Done by Gonzalo Gómez (23rd November)
+
+For implementing this parts we have decided to implement this classes:
+
+  Client: v0.1.0
+
+  Client_Controller: v0.1.0
+
+  ClientControl: v0.1.0
+
+  BusinessOwner: v0.1.0
+
+  AppOwner: v0.1.0
+  
+# 5 TESTING
+Not done
