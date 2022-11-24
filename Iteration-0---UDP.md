@@ -161,5 +161,5 @@ We estimate that we end iterations until 9th of December. We planed to make alph
 
 # 7. BUDGET
 
-Each working hour of each member of a team costs 20€. We also assume that we will no have any other additional expenses. The final cost of a project is estimated at 4780€ (239h * 20€)
+Each working hour of each member of a team costs 20€. The cost of Interanion 0 is 1000€, and the cost of the last Interaction is estimated at 2000€. We also assume that we will no have any other additional expenses. The final cost of a project is estimated at 26900€ (239h * 5people * 20€  + 1000€ + 2000€ ).
 
