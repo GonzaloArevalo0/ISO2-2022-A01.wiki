@@ -6,7 +6,7 @@ Done by Jakub and Gonzalo (24th November)
 The business owners to make an offer to the pilgrims (who have agreed to share specified data) to make them known and also to encourage the pilgrims to make another trip
 
 The business owners must be able to:
-*Make an offer to the most active pilgrims (who have agreed to share specified data)
+* Make an offer to the most active pilgrims (who have agreed to share specified data)
 
 The offer has to consist of:
 * Discount
