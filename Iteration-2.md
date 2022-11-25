@@ -31,4 +31,21 @@ For design part we made a Static Class Diagram of a Design Model with the presen
 ![](https://github.com/GonzaloArevalo0/ISO2-2022-A01/blob/documentation/wikiPhotos/IT2Desing.png)
 
 # 4. IMPLEMENTATION
+Done by Gonzalo G (25th November)
+We have decided to implement this classes in this iteration:
+```
+BusinessOwnerControl v0.2.0
+ *Function addBusiness v.0.2.0
+ *Function editInfo v.0.2.0
+ *Function deleteInfo v.0.2.0
+ *Function displayBusinessDetails v.0.2.0
+JFrameBusinessOwner v0.2.0
+BusinessOwnerControler v0.2.0
+ *Function addBusiness v.0.2.0
+ *Function editInfo v.0.2.0
+ *Function deleteInfo v.0.2.0
+ *Function displayBusinessDetails v.0.2.0
+```
+  
 # 5. TESTING
+Not Done
