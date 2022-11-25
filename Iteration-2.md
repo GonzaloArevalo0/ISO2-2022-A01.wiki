@@ -39,7 +39,11 @@ BusinessOwnerControl v0.2.0
  *Function editInfo v.0.2.0
  *Function deleteInfo v.0.2.0
  *Function displayBusinessDetails v.0.2.0
+
+
 JFrameBusinessOwner v0.2.0
+
+
 BusinessOwnerControler v0.2.0
  *Function addBusiness v.0.2.0
  *Function editInfo v.0.2.0
