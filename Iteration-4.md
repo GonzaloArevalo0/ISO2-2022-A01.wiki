@@ -18,6 +18,13 @@ The server must have the functionality of:
 
 
 # 2. ANALYSIS
+
+Done by Jakub and Gonzalo (25th November)
+
+For analysis part we made a Static Class Diagram of a Analysis Model:
+
+![]()
+
 # 3. DESIGN
 # 4. IMPLEMENTATION
 # 5. TESTING
