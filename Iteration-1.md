@@ -40,5 +40,7 @@ For implementing this parts we have decided to implement this classes:
 
   AppOwner: v0.1.0
   
+  DBAgent: v0.1.0
+  
 # 5 TESTING
 Not done
