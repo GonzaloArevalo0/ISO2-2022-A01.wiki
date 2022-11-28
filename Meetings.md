@@ -122,7 +122,7 @@ _1. CONTROL OF THE WORK DONE_
 
 Everyone explained in a brief way their work so far. We detected an error in iteration 2: a class was missing in the Design diagram. We fixed the problem in v2.2.1 of the VPP files and merged it in stable version v4.2.0. This also affected the implementation part, so the corresponding missing class was added. 
 
-We also realized a misunderstanding in the branching part. We added in IT2 all files corresponding to the previous iterations. This was a mistake and we deleted files from IT1 in IT2 branch. From now on, we will commit to each branch only the corresponding files of that iteration.
+We also realized a misunderstanding in the branching part. We added in IT2 all files corresponding to the previous iterations. This was a mistake and we deleted files from IT1 in IT2 branch. From now on, we will commit to each branch only the corresponding files of that iteration. Also in the iteration 2 branch, the name of a folder was not correct, so we changed it.
 
 _2. PULL REQUESTS_
 
