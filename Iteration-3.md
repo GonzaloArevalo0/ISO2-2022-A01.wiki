@@ -30,4 +30,20 @@ For design part we made a Static Class Diagram of a Design Model with the presen
 
 ![](https://github.com/GonzaloArevalo0/ISO2-2022-A01/blob/documentation/wikiPhotos/IT3Design.png)
 # 4. IMPLEMENTATION
+Done by Gonzalo G (28th November)
+
+We have decided to implement this classes in this iteration:
+```
+Resources v0.3.0
+ 
+Route_Controller v0.3.0
+ *Function add_route v.0.3.0
+ *Function modify_route v.0.3.0
+ *Function display_route v.0.3.0
+ 
+Route v0.3.0
+
+```
 # 5. TESTING
+
+Not Done
