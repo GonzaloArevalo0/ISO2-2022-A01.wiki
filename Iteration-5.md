@@ -1,7 +1,7 @@
 Iteration 5 corresponds to UC6 and FR6 "Current position information".
 
 # 1. REQUIREMENTS
-Done by Jakub and Gonzalo (23th November)
+Done by Jakub and Gonzalo (28th November)
 
 The pilgrim should be able to search for an specific point or resource according to his current position. However, for this UC we are only focusing on the server part. 
 
@@ -10,7 +10,7 @@ The server should be able to process information regarding to:
 *  Display resources based on that current position
 
 # 2. ANALYSIS
-Done by Jakub and Gonzalo (23th November)
+Done by Jakub and Gonzalo (28th November)
 
 For analysis part we made a Static Class Diagram of an Analysis Model:
 
