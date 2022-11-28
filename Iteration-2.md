@@ -49,7 +49,9 @@ BusinessOwnerControler v0.2.0
  *Function editInfo v.0.2.0
  *Function deleteInfo v.0.2.0
  *Function displayBusinessDetails v.0.2.0
+
+OfferedService v0.2.0
 ```
-  
+We added the class OfferedService v0.2.0 fixed in meeting #5 on 28th November    
 # 5. TESTING
 Not Done
