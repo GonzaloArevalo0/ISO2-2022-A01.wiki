@@ -107,3 +107,23 @@ Everyone explained in a brief way their work so far. Any incident or error was r
 _2. VISUAL PARADIGM FILES VERSIONING_
 
 As we are trying to represent the analysis and design phases with UML diagrams, we were just uploading an image of it in the corresponding part of each iteration. However, we decided to document it in a better way by uploading the Visual Paradigm files in the documentation branch so versioning rules are necesary. This VPP files versiong is developed in [Visual Paradigm files versioning](https://github.com/GonzaloArevalo0/ISO2-2022-A01/wiki/Configuration-plan#4-vpp-files-versioning).
+
+# MEETING #5 (28/11/2022)
+
+An hour meeting to control everyone is going well with their role in each iteration. We also talked about the possibility to pull the first iterations.
+
+**PLANNING FOR THIS MEETING:**
+
+```
+1. Control of the work done
+2. Pull requests
+```
+_1. CONTROL OF THE WORK DONE_
+
+Everyone explained in a brief way their work so far. We detected an error in iteration 2: a class was missing in the Design diagram. We fixed the problem in v2.2.1 of the VPP files and merged it in stable version v4.2.0. This also affected the implementation part, so the corresponding missing class was added. 
+
+We also realized a misunderstanding in the branching part. We added in IT2 all files corresponding to the previous iterations. This was a mistake and we deleted files from IT1 in IT2 branch. From now on, we will commit to each branch only the corresponding files of that iteration.
+
+_2. PULL REQUESTS_
+
+Until the moment, we were not opening pull requests to the main development branch of the iterations done. This was because we wanted to make sure everyone understood the workflow of the project. From now on, we will try to open pull requests with some days of margin once an iteration is fully finished. We decided to keep this margin in order to detect any possible incident before pulling.
