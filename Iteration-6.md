@@ -15,7 +15,7 @@ Done by Jakub and Gonzalo (29th November)
 
 For the analysis part we made a Static Class Diagram of an Analysis Model:
 
-![](https://github.com/GonzaloArevalo0/ISO2-2022-A01/blob/documentation/wikiPhotos/IT6Analysis.png))
+![](https://github.com/GonzaloArevalo0/ISO2-2022-A01/blob/documentation/wikiPhotos/IT6Analysis.png)
 # 3. DESIGN
 # 4. IMPLEMENTATION
 # 5. TESTING
