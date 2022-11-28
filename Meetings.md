@@ -124,6 +124,8 @@ Everyone explained in a brief way their work so far. We detected an error in ite
 
 We also realized a misunderstanding in the branching part. We added in IT2 all files corresponding to the previous iterations. This was a mistake and we deleted files from IT1 in IT2 branch. From now on, we will commit to each branch only the corresponding files of that iteration. Also in the iteration 2 branch, the name of a folder was not correct, so we changed it.
 
+We also detected that some of the commits made did not have the correct title message and we will fix it for next commits. (Specially in iterations branch commits)
+
 _2. PULL REQUESTS_
 
 Until the moment, we were not opening pull requests to the main development branch of the iterations done. This was because we wanted to make sure everyone understood the workflow of the project. From now on, we will try to open pull requests with some days of margin once an iteration is fully finished. We decided to keep this margin in order to detect any possible incident before pulling.
