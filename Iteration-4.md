@@ -27,7 +27,7 @@ For analysis part we made a Static Class Diagram of a Analysis Model:
 
 # 3. DESIGN
 
-Done by Lucía and Alejandro (28nd November)
+Done by Lucía and Alejandro (28th November)
 
 For design part we made a Static Class Diagram of a Design Model with the presentation, domain and persistence layers:
 
