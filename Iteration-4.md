@@ -45,7 +45,5 @@ Offer_Controller v0.4.0
  *Function getMostActivePilgrim v.0.4.0
  *Function operation v.0.4.0
  
-
-
 ```
 # 5. TESTING
