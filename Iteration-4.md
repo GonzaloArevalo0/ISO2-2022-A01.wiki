@@ -34,4 +34,18 @@ For design part we made a Static Class Diagram of a Design Model with the presen
 
 ![](https://github.com/GonzaloArevalo0/ISO2-2022-A01/blob/documentation/wikiPhotos/IT4%20Desing.png)
 # 4. IMPLEMENTATION
+Done by Gonzalo G (29th November)
+
+We have decided to implement this classes in this iteration:
+```
+OfferForPilgrim v0.4.0
+ 
+Offer_Controller v0.4.0
+ *Function calculatePilgrimActivity v.0.4.0
+ *Function getMostActivePilgrim v.0.4.0
+ *Function operation v.0.4.0
+ 
+
+
+```
 # 5. TESTING
