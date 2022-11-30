@@ -24,4 +24,16 @@ For design part we made a Static Class Diagram of a Design Model with the presen
 ![](https://github.com/GonzaloArevalo0/ISO2-2022-A01/blob/documentation/wikiPhotos/IT5Design.png)
 
 # 4. IMPLEMENTATION
+Done by Gonzalo G (30th November)
+
+We have decided to implement this classes in this iteration:
+```
+Position v0.5.0
+ 
+PositionController v0.5.0
+ *Function calculate_current_position v.0.5.0
+ *Function display_resources v.0.5.0
+/
+ 
+```
 # 5. TESTING
