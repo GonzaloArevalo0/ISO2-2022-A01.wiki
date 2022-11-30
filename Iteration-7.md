@@ -16,6 +16,12 @@ When adding a new blog it should have the following characteristics for the serv
 * Route associated to the blog
 
 # 2. ANALYSIS
+Done by Jakub and Gonzalo (30th November)
+
+For analysis part we made a Static Class Diagram of an Analysis Model:
+
+![](https://github.com/GonzaloArevalo0/ISO2-2022-A01/blob/documentation/wikiPhotos/IT7Analysis.png)
+
 # 3. DESIGN
 # 4. IMPLEMENTATION
 # 5. TESTING
