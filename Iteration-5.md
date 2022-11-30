@@ -33,7 +33,7 @@ Position v0.5.0
 PositionController v0.5.0
  *Function calculate_current_position v.0.5.0
  *Function display_resources v.0.5.0
-/
+
  
 ```
 # 5. TESTING
