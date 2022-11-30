@@ -1,0 +1,21 @@
+Iteration 7 corresponds to UC7 and FR7 "Route blog administration".
+
+# 1. REQUIREMENTS
+Done by Jakub and Gonzalo (30th November)
+
+The pilgrim should be able to publish a blog of the route sharing photos, comments and point of interest. However, for this UC we are only focusing on the server part. 
+
+The server should be able to process information regarding to:
+* Creating or deleting a new blog
+* Adding or deleting shared photos
+* Adding, editing or deleting comments
+* Adding or deleting point of interest
+
+When adding a new blog it should have the following characteristics for the server to process it:
+* Date of creation 
+* Route associated to the blog
+
+# 2. ANALYSIS
+# 3. DESIGN
+# 4. IMPLEMENTATION
+# 5. TESTING
