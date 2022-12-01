@@ -21,7 +21,7 @@ Done by Jakub and Gonzalo (1st December)
 
 For the analysis part we made a Static Class Diagram of an Analysis Model:
 
-![]()
+![](https://github.com/GonzaloArevalo0/ISO2-2022-A01/blob/documentation/wikiPhotos/IT8Analysis.png)
 # 3. DESIGN
 # 4. IMPLEMENTATION
 # 5. TESTING
