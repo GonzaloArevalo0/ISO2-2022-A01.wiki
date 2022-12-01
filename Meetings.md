@@ -129,3 +129,18 @@ We also detected that some of the commits made did not have the correct title me
 _2. PULL REQUESTS_
 
 Until the moment, we were not opening pull requests to the main development branch of the iterations done. This was because we wanted to make sure everyone understood the workflow of the project. From now on, we will try to open pull requests with some days of margin once an iteration is fully finished. We decided to keep this margin in order to detect any possible incident before pulling.
+
+# MEETING #6 (01/12/2022)
+
+This was an emergency meeting as it was not part of our plan. We decided to meet because today we finished the the testing part in lectures. This was a 30 minutes meeting to talk about testing issues among our project.
+
+**PLANNING FOR THIS MEETING:**
+
+```
+1. Testing control
+```
+_1. TESTING CONTROL_
+
+For the moment, we were not including a test part in our maven code. Although in our planning schedule we have the corresponding part to testing step, we did not do anything related to it in practice. 
+
+We decided to add from iteration 6 to the end, a maven part related to test cases for each class developed in the iteration. These test classes will be empty and just theoretically significant to simulate the testing part of our project. 
