@@ -1,0 +1,27 @@
+Iteration 8 corresponds to UC8 and FR8 "Pilgrims comment section management".
+
+# 1. REQUIREMENTS
+Done by Jakub and Gonzalo (1st December)
+
+Pilgrims can add comments to the different businesses included in the application.
+
+
+The server should be able to process information regarding:
+* Creating/editing/deleting a comment
+
+
+When adding a new comment it should have the following characteristics for the server to process it:
+* Date of creation 
+* Association to offered service
+
+
+# 2. ANALYSIS
+
+Done by Jakub and Gonzalo (1st December)
+
+For the analysis part we made a Static Class Diagram of an Analysis Model:
+
+![]()
+# 3. DESIGN
+# 4. IMPLEMENTATION
+# 5. TESTING
