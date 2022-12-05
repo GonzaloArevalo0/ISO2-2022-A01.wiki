@@ -13,6 +13,12 @@ The administrator must be able to:
 
 
 # 2. ANALYSIS
+Done by Jakub and Gonzalo (5th December)
+
+For analysis part we made a Static Class Diagram of an Analysis Model:
+
+![](https://github.com/GonzaloArevalo0/ISO2-2022-A01/blob/documentation/wikiPhotos/IT9Analysis.png)
+
 # 3. DESIGN
 # 4. IMPLEMENTATION
 # 5. TESTING
