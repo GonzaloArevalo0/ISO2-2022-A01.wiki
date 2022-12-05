@@ -1,0 +1,18 @@
+Iteration 9 corresponds to UC9 and FR9 "Consult Statistics".
+
+# 1. REQUIREMENTS
+Done by Jakub and Gonzalo (2nd December)
+
+The administrator should be able to consult statistics about the application. 
+
+The administrator must be able to:
+* Consult number of businesses added to Pilgrimfy
+* Consult number of pilgrims that are using or used the application
+* Consult number of pilgrims who rated 4 or 5 stars the different services
+* Making an analysis of the most important reviews
+
+
+# 2. ANALYSIS
+# 3. DESIGN
+# 4. IMPLEMENTATION
+# 5. TESTING
