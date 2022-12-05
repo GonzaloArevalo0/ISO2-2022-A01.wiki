@@ -30,4 +30,22 @@ For design part we made a Static Class Diagram of a Design Model with the presen
 ![](https://github.com/GonzaloArevalo0/ISO2-2022-A01/blob/documentation/wikiPhotos/IT7Design.png)
 
 # 4. IMPLEMENTATION
+Done by Gonzalo G (5th December)
+
+We have decided to implement this classes in this iteration:
+```
+Blog v0.7.0
+
+BlogController v0.7.0
+ *Function create_blog v0.7.0
+ *Function delete_blog v0.7.0
+ *Function add_photo v0.7.0
+ *Function delete_photo v0.7.0
+ *Function add_comment v0.7.0
+ *Function modify_comment v0.7.0
+ *Function delete_comment v0.7.0
+ *Function add_pinterest v0.7.0
+ *Function delete_pinterest v0.7.0
+```
 # 5. TESTING
+Not done
