@@ -32,4 +32,15 @@ For design part we made a Static Class Diagram of a Design Model with the presen
 
 
 # 4. IMPLEMENTATION
+Done by Gonzalo G (7th November)
+
+We have decided to implement this classes in this iteration:
+```
+Comment v0.8.0
+
+CommentController v0.8.0
+ *Function addComment v.0.8.0
+ 
+```
 # 5. TESTING
+Not done
