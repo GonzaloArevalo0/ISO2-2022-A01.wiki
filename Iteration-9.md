@@ -39,9 +39,9 @@ Package org.it9.Client_Domain:
   *Function make_analysis_reviews v0.9.0
   *Function consult_numb_pilgrims_goodrates v0.9.0
 Package org.it9.Presentation:
- JFrameAdministrator
+ JFrameAdministrator v0.9.0
 Package org.it9.Server_Domain:
- Review_Analysis
+ Review_Analysis v0.9.0
   
 ```
 # 5. TESTING
