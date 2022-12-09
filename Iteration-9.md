@@ -27,4 +27,22 @@ For design part we made a Static Class Diagram of a Design Model with the presen
 ![](https://github.com/GonzaloArevalo0/ISO2-2022-A01/blob/documentation/wikiPhotos/IT9Design.png)
 
 # 4. IMPLEMENTATION
+Done by Gonzalo G (9th December)
+
+We have decided to implement this classes in this iteration:
+
+```
+Package org.it9.Client_Domain:
+ AdministratorControl v0.9.0
+  *Function consult_numb_bussines v0.9.0
+  *Function consult_numb_pilgrims v0.9.0
+  *Function make_analysis_reviews v0.9.0
+  *Function consult_numb_pilgrims_goodrates v0.9.0
+Package org.it9.Presentation:
+ JFrameAdministrator
+Package org.it9.Server_Domain:
+ Review_Analysis
+  
+```
 # 5. TESTING
+Not Done
