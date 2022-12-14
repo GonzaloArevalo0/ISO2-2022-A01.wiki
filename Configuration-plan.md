@@ -35,39 +35,39 @@ Our versioning configuration will follow the common structure of "Major.minor.pa
 
 Therefore, the versions of the system resulting per iteration are:
 
-**1. Iteration 1:** v0.0.0 → v.0.1.0
+**1. Iteration 1:** (Login) v0.0.0 → v.0.1.0
 
 In the iteration 1 we add the login functionality to the system, as a result, we increase the minor in 1 unit. Considering we can have erros in implementation, this could lead to the version of the system v.0.1.X, in which those X bug fixes would be performed in the branch “it1-testing”.
 
-**2. Iteration 2:** v0.1.0 → v.0.2.0
+**2. Iteration 2:** (Business profile management) v0.1.0 → v.0.2.0
 
 In the iteration 2 we add the business profile management to the system, as a result, we increase the minor in 1 unit. Considering we can have erros in implementation, this could lead to the version of the system v.0.2.X, in which those X bug fixes would be performed in the branch “it2-testing”.
 
-**3. Iteration 3:*** v0.2.0 → v.0.3.0
+**3. Iteration 3:** (Route Planning Management) v0.2.0 → v.0.3.0
 
 In the iteration 3 we add the route planning management functionality to the system, as a result, we increase the minor in 1 unit. Considering we can have errors in implementation, this could lead to the version of the system v.0.3.X, in which those X bug fixes would be performed in the branch “it3-testing”.
 
-**4. Iteration 4:** v0.3.0 → v.0.4.0
+**4. Iteration 4:** (Offers to pilgrims management) v0.3.0 → v.0.4.0
 
 In the iteration 4 we add offers to pilgrim management functionality to the system, as a result, we increase the minor in 1 unit. Considering we can have errors in implementation, this could lead to the version of the system v.0.4.X, in which those X bug fixes would be performed in the branch “it4-testing”.
 
-**5. Iteration 5:** v0.4.0 → v.0.5.0
+**5. Iteration 5:** (Current position information) v0.4.0 → v.0.5.0
 
 In the iteration 5 we add the current position information functionality to the system, as a result, we increase the minor in 1 unit. Considering we can have errors in implementation, this could lead to the version of the system v.0.5.X, in which those X bug fixes would be performed in the branch “it5-testing”.
 
-**6. Iteration 6:** v0.5.0 → v.0.6.0
+**6. Iteration 6:** (Business comment section management) v0.5.0 → v.0.6.0
 
 In the iteration 6 we add business comment section management functionality to the system, as a result, we increase the minor in 1 unit. Considering we can have errors in implementation, this could lead to the version of the system v.0.6.X, in which those X bug fixes would be performed in the branch “it6-testing”.
 
-**7. Iteration 7:** v0.6.0 → v.0.7.0
+**7. Iteration 7:** (Route blog administration) v0.6.0 → v.0.7.0
 
 In the iteration 7 we add route blog administration functionality to the system, as a result, we increase the minor in 1 unit. Considering we can have errors in implementation, this could lead to the version of the system v.0.7.X, in which those X bug fixes would be performed in the branch “it7-testing”.
 
-**8. Iteration 8:** v0.7.0 → v.0.8.0
+**8. Iteration 8:** (Pilgrims comment section management) v0.7.0 → v.0.8.0
 
 In the iteration 8 we add pilgrims comment section management functionality to the system, as a result, we increase the minor in 1 unit. Considering we can have errors in implementation, this could lead to the version of the system v.0.8.X, in which those X bug fixes would be performed in the branch “it8-testing”.
 
-**9. Iteration 9:** v0.8.0 → v.0.9.0
+**9. Iteration 9:** (Consult Statistics) v0.8.0 → v.0.9.0
 
 In the iteration 9 we add the consult statistics functionality to the system, as a result, we increase the minor in 1 unit. Considering we can have errors in implementation, this could lead to the version of the system v.0.9.X, in which those X bug fixes would be performed in the branch “it9-testing”.
 
