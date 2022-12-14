@@ -38,6 +38,12 @@ We have decided to implement this classes in this iteration:
 
    * Client_Domain
 
+    - BusinessOwnerControl v0.3.0
+     
+       seeComments() v0.1.0
+
+       respondComments() v0.1.0    
+
     - AdministratorControl v0.1.0
 
        consult_numb_business() v0.1.0
