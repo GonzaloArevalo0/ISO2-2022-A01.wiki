@@ -122,9 +122,9 @@ We have decided to implement this classes in this iteration:
 
         getAddress() v0.1.0
 
-        setAddress()v0.1.0
+        setAddress() v0.1.0
 
-        AppOwner()v0.1.0
+        AppOwner() v0.1.0
 
 
      
