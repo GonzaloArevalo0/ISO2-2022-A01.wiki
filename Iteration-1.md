@@ -38,11 +38,19 @@ For implementing this parts we have decided to implement this classes:
 
    - ClientControl: v0.1.0
 
+      authenticate()
+
+      register()        
+
  * Server_Domain:
 
    - Client: v0.1.0
 
    - Client_Controller: v0.1.0
+   
+      authenticate()
+
+      register() 
  
    - BusinessOwner: v0.1.0
 
