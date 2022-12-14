@@ -66,7 +66,7 @@ We have decided to implement this classes in this iteration:
 ```
 We added the class OfferedService v0.2.0 fixed in meeting #5 on 28th November   
 
-Problems detected: At the begining we didn´t know exactly how to implement the version of the classes. We decided how to fix that following what we decided in Meeting #8.
+Problems detected: At the beginning we didn´t know exactly how to implement the version of the classes. We decided how to fix that following what we decided in Meeting #8.
 
 Version 0.2.0
  
