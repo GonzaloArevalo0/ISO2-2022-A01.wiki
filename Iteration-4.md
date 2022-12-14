@@ -38,13 +38,28 @@ Done by Gonzalo G (29th November)
 
 We have decided to implement this classes in this iteration:
 ```
-   *OfferForPilgrim v0.1.0
+   *Server_Domain
+
+     - OfferForPilgrim v0.1.0
  
-Offer_Controller v0.4.0
- *Function calculatePilgrimActivity v.0.4.0
- *Function getMostActivePilgrim v.0.4.0
- *Function operation v.0.4.0
- 
+     - Offer_Controller v0.1.0
+
+        calculatePilgrimActivity() v0.1.0
+
+        getMostActivePilgrim() v0.1.0
+     
+     -BusinessOwner v0.3.0
+
+       makeOffer() v0.1.0
+    
+     -BusinessOwner_Controller v0.2.0
+
+       makeOffer() v0.1.0  
+        
 ```
+Problems detected:At the begining we didn´t know exactly how to implement the version of the classes. We decided how to fix that following what we decided in Meeting #8.
+
+Version 0.4.0
+
 # 5. TESTING
 Not done
