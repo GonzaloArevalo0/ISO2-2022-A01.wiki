@@ -34,16 +34,108 @@ Done by Gonzalo G (28th November)
 
 We have decided to implement this classes in this iteration:
 ```
-Resources v0.3.0
+   * Presentation:
+
+      - JFrameLogin:v0.2.0
+     
+      - JFrameBusinessOwner:v0.2.0
+   
+   * Server_Domain:
+     
+      -Resources v0.1.0
+    
+        getName() v0.1.0
+
+        setName() v0.1.0
+
+        getType() v0.1.0
+
+        setType() v0.1.0
+
+        getLocation() v0.1.0
+
+        setLocation() v0.1.0
+
+        Resources() v0.1.0
+          
+      -Route v0.1.0 
+       
+        getName() v0.1.0
+
+        setName() v0.1.0
+
+        getBegin_date() v0.1.0
+
+        setBegin_date() v0.1.0
+
+        getEnd_date() v0.1.0
+
+        setEnd_date() v0.1.0
+
+        getDescription() v0.1.0
+
+        setDescription() v0.1.0
+
+        Route() v0.1.0
+
+      -Route_Controller v0.1.0
+
+        add_route() v0.1.0
+
+        modify_route() v0.1.0
+
+        display_route v0.1.0
+
+      -Client v0.2.0
  
-Route_Controller v0.3.0
- *Function add_route v.0.3.0
- *Function modify_route v.0.3.0
- *Function display_route v.0.3.0
+        getLogin() v0.1.0
+
+        setLogin() v0.1.0
+
+        getPassword() v0.1.0
+
+        Client() v0.1.0
+
+        setPassword() v0.1.0
+
+      -BusinessOwner v0.2.0
+       
+        getBusiness_name() v0.1.0
+
+        setBusiness_name() v0.1.0
+
+        getType() v0.1.0
+
+        setType() v0.1.0
+       
+        BusinessOwner() v0.1.0
+
+      -AppOwner v0.2.0
+     
+        getName() v0.1.0
+
+        setName() v0.1.0
+
+        getDni() v0.1.0
+
+        setDni() v0.1.0
+
+        getAddress() v0.1.0
+
+        setAddress()v0.1.0
+
+        AppOwner()v0.1.0
+
+
+     
  
-Route v0.3.0
+
 
 ```
+Problems detected:At the begining we didn´t know exactly how to implement the version of the classes. We decided how to fix that following what we decided in Meeting #8.
+
+Version 0.3.0
+
 # 5. TESTING
 
 Not Done
