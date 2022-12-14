@@ -36,11 +36,18 @@ Done by Gonzalo G (7th November)
 
 We have decided to implement this classes in this iteration:
 ```
-Comment v0.8.0
+   *Server_Domain:
 
-CommentController v0.8.0
- *Function addComment v.0.8.0
+    - Comment v0.1.0
+
+    - CommentController v0.1.0
+       addComment() v0.1.0
  
 ```
+Problems detected:At the beginning we didn´t know exactly how to implement the version of the classes. We decided how to fix that following what we decided in Meeting #8.
+
+Version 0.8.0
+
+
 # 5. TESTING
 Not done
