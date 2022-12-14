@@ -143,4 +143,52 @@ _1. TESTING CONTROL_
 
 For the moment, we were not including a test part in our maven code. Although in our planning schedule we have the corresponding part to testing step, we did not do anything related to it in practice. 
 
-We decided to add from iteration 6 to the end, a maven part related to test cases for each class developed in the iteration. These test classes will be empty and just theoretically significant to simulate the testing part of our project. 
+We decided to add from iteration 6 to the end, a maven part related to test cases for each class developed in the iteration. These test classes will be empty and just theoretically significant to simulate the testing part of our project.
+
+# MEETING #7 (09/12/2022)
+
+This was a 45 minutes meeting to check the progress done as, according to the plannification, today we should have finished all the iterations. Also we re-discussed the pull requests part.
+
+**PLANNING FOR THIS MEETING:**
+
+```
+1. Control of the work
+2. Pull requests
+```
+_1. CONTROL OF THE WORK DONE_
+
+We all made a brief summary about our work so far and marked as finished the iterations part. At this moment, we can consider that most of the work about iterations is done, and there will only be pending future changes once the boss provides feedback.
+
+_2. PULL REQUESTS_
+
+As there were some problems last week with the meetings (we could not meet), we decided to make all pending pull requests to the main development branch in the next meeting. All the members of the group agreed on this as it does not affect the overall workflow and the product.
+
+# MEETING #8 (14/12/2022)
+
+This was an hour and 30 minutes meeting to make some important decisions after feedback was provided to us. These enhancements were about the overall workflow of the project and releases.
+
+**PLANNING FOR THIS MEETING:**
+
+```
+1. Pull requests (From last meeting)
+2. Tags and releases
+3. Classes versions
+4. Workflow and versions table
+```
+_1. PULL REQUESTS_
+
+In the last meeting, we agreed to accept and make all the pull requests left to be done. No issuess addressed.
+
+_2. TAGS AND RELEASES_
+
+In the last meeting with our boss, he said he wanted a tag for each version (feature that we were not aware of until this moment). So we added a tag for each [system version](https://github.com/GonzaloArevalo0/ISO2-2022-A01/wiki/Configuration-plan#3-versioning) in concordance with the last commit of each associated branch. 
+
+For the releases, re-established the date of alpha and beta due to issues created after the feedback. However, this does not affect the comercializable release, which is the most important one. To check the date of each release check the [planning](https://github.com/GonzaloArevalo0/ISO2-2022-A01/wiki/Iteration-0---UDP#6-planning-calendar).
+
+_3. CLASSES VERSIONS_
+
+At this point of the project, we realized that we were not versioning correctly the classes implemented in the project. So we decided to change these versions in each of the iterations along the documentation of the project. This was the major correction we were issued in the meeting with the boss.
+
+_4. WORKFLOW AND VERSION TABLE_
+
+The boss also demanded a table which includes an overview of the progress made along the working period of the project. This [table]() makes a relation between the iterations, components, classes, classes status and versions.
