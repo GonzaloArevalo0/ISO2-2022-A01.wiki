@@ -32,17 +32,38 @@ Done by Gonzalo G (9th December)
 We have decided to implement this classes in this iteration:
 
 ```
+   * Presentation
 
- AdministratorControl v0.9.0
-  *Function consult_numb_bussines v0.9.0
-  *Function consult_numb_pilgrims v0.9.0
-  *Function make_analysis_reviews v0.9.0
-  *Function consult_numb_pilgrims_goodrates v0.9.0
+    - JFrameAdministrator v0.1.0 
 
- JFrameAdministrator v0.9.0
+   * Client_Domain
 
- Review_Analysis v0.9.0
+    - AdministratorControl v0.1.0
+       consult_numb_business v0.1.0
+       consult_numb_pilgrims v0.1.0
+       make_analysis_reviews() v0.1.0
+       consult_numb_pilgrims_goodrates() v0.1.0
+
+
+   * Server_Domain 
+
+      - AppOwnerControler v0.1.0
+
+        control_numb_business() v0.1.0
+
+        consult_numb_pilgrims() v0.1.0
+
+        make_analysis_reviews() v0.1.0
+
+        consult_numb_pilgrims_goodrates() v0.1.0
+
+      - Review_Analysis v0.1.0
+
+    
   
 ```
+Problems detected:At the begining we didn´t know exactly how to implement the version of the classes. We decided how to fix that following what we decided in Meeting #8.
+
+Version 0.9.0
 # 5. TESTING
 Not Done
