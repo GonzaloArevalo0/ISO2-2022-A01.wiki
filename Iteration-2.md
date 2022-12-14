@@ -53,9 +53,13 @@ We have decided to implement this classes in this iteration:
    * Server_Domain: 
 
     - BusinessOwnerControler v0.1.0
+
        addBusiness() v0.1.0
+
        editInfo() v0.1.0
+
        deleteInfo() v0.1.0
+
        displayBusinessDetails() v0.1.0
 
     - OfferedService v0.1.0
