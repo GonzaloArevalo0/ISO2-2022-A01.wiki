@@ -34,24 +34,35 @@ For design part we made a Static Class Diagram of a Design Model with the presen
 Done by Gonzalo G (25th November)
 We have decided to implement this classes in this iteration:
 ```
-BusinessOwnerControl v0.2.0
- *Function addBusiness v.0.2.0
- *Function editInfo v.0.2.0
- *Function deleteInfo v.0.2.0
- *Function displayBusinessDetails v.0.2.0
+  * Presentation:
 
+   - JFrameBusinessOwner v0.1.0
 
-JFrameBusinessOwner v0.2.0
+  * Client_Domain:
 
+   - BusinessOwnerControl v0.1.0
 
-BusinessOwnerControler v0.2.0
- *Function addBusiness v.0.2.0
- *Function editInfo v.0.2.0
- *Function deleteInfo v.0.2.0
- *Function displayBusinessDetails v.0.2.0
+      addBusiness() v0.1.0
 
-OfferedService v0.2.0
+      editInfo() v0.1.0
+
+      deleteInfo() v0.1.0
+ 
+      displayBusinessDetails() v0.1.0
+
+   * Server_Domain: 
+
+    - BusinessOwnerControler v0.1.0
+       addBusiness() v0.1.0
+       editInfo() v0.1.0
+       deleteInfo() v0.1.0
+       displayBusinessDetails() v0.1.0
+
+    - OfferedService v0.1.0
 ```
-We added the class OfferedService v0.2.0 fixed in meeting #5 on 28th November    
+We added the class OfferedService v0.2.0 fixed in meeting #5 on 28th November   
+
+Problems detected: At the begining we didn´t know exactly how to implement the version of the classes. We decided how to fix that following what we decided in Meeting #8.
+ 
 # 5. TESTING
 Not Done
