@@ -30,19 +30,26 @@ Done by Gonzalo G (2nd December)
 
 We have decided to implement this methods in classes we already have and upload this classes
 ```
-BusinessOwner v0.6.0
- *Function makeOffer v0.6.0
- *Function seeComents v0.6.0
- *Function respondComments v0.6.0
- *Functions Getters and Setters v0.6.0 
+   
+   * Server_Domain:
+
+     - BusinessOwner v0.4.0
+
+        seeComents() v0.1.0
+
+        respondComments() v0.1.0
  
-BusinessOwner_Controller v0.6.0
- *Function makeOffer v0.6.0
- *Function offerService v0.6.0
- *Function seeComments v0.6.0
- *Function respondComments v0.6.0
+     - BusinessOwner_Controller v0.3.0
+
+        seeComments() v0.1.0
+
+        respondComments() v0.1.0
 
  
 ```
+
+Problems detected:At the beginning we didn´t know exactly how to implement the version of the classes. We decided how to fix that following what we decided in Meeting #8.
+
+Version 0.6.0
 # 5. TESTING
 Not Done
