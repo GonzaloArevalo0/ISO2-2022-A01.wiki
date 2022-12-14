@@ -34,7 +34,9 @@ We have decided to implement this classes in this iteration:
     - Position v0.1.0
  
     - PositionController v0.1.0
+
        calculate_current_position() v.0.1.0
+
        display_resources() v.0.1.0
 
  
