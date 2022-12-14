@@ -39,9 +39,13 @@ We have decided to implement this classes in this iteration:
    * Client_Domain
 
     - AdministratorControl v0.1.0
-       consult_numb_business v0.1.0
-       consult_numb_pilgrims v0.1.0
+
+       consult_numb_business() v0.1.0
+
+       consult_numb_pilgrims() v0.1.0
+
        make_analysis_reviews() v0.1.0
+
        consult_numb_pilgrims_goodrates() v0.1.0
 
 
@@ -65,5 +69,6 @@ We have decided to implement this classes in this iteration:
 Problems detected:At the begining we didn´t know exactly how to implement the version of the classes. We decided how to fix that following what we decided in Meeting #8.
 
 Version 0.9.0
+
 # 5. TESTING
 Not Done
