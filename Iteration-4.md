@@ -43,7 +43,7 @@ We have decided to implement this classes in this iteration:
 
      - BusinessOwnerControl v0.2.0
        
-        MakeOffer() v0.1.0 
+        makeOffer() v0.1.0 
 
 
     * Server_Domain
