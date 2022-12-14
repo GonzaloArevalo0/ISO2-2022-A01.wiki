@@ -38,7 +38,15 @@ Done by Gonzalo G (29th November)
 
 We have decided to implement this classes in this iteration:
 ```
-   *Server_Domain
+
+    * Client_Domain
+
+     - BusinessOwnerControl v0.2.0
+       
+        MakeOffer() v0.1.0 
+
+
+    * Server_Domain
 
      - OfferForPilgrim v0.1.0
  
@@ -57,7 +65,7 @@ We have decided to implement this classes in this iteration:
        makeOffer() v0.1.0  
         
 ```
-Problems detected:At the begining we didn´t know exactly how to implement the version of the classes. We decided how to fix that following what we decided in Meeting #8.
+Problems detected:At the beginning we didn´t know exactly how to implement the version of the classes. We decided how to fix that following what we decided in Meeting #8.
 
 Version 0.4.0
 
