@@ -4,7 +4,7 @@ When doing the iterations, we have used the concept of iterative and incremental
 
 In each row we include the new classes or the ones modified
 
-
+![](https://github.com/GonzaloArevalo0/ISO2-2022-A01/blob/documentation/wikiPhotos/Tabla.png)
 
 
 # Individually
