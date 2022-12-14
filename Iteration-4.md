@@ -38,7 +38,7 @@ Done by Gonzalo G (29th November)
 
 We have decided to implement this classes in this iteration:
 ```
-OfferForPilgrim v0.4.0
+   *OfferForPilgrim v0.1.0
  
 Offer_Controller v0.4.0
  *Function calculatePilgrimActivity v.0.4.0
