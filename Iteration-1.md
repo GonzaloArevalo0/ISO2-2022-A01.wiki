@@ -38,9 +38,9 @@ For implementing this parts we have decided to implement this classes:
 
    - ClientControl: v0.1.0
 
-      authenticate()
+      authenticate() v0.1.0
 
-      register()        
+      register() v0.1.0        
 
  * Server_Domain:
 
@@ -48,9 +48,9 @@ For implementing this parts we have decided to implement this classes:
 
    - Client_Controller: v0.1.0
    
-      authenticate()
+      authenticate() v0.1.0
 
-      register() 
+      register()  v0.1.0
  
    - BusinessOwner: v0.1.0
 
