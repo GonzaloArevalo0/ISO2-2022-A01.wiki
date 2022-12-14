@@ -64,7 +64,7 @@ We have decided to implement this classes in this iteration:
 
 
 ```
-Problems detected:At the begining we didn´t know exactly how to implement the version of the classes. We decided how to fix that following what we decided in Meeting #8.
+Problems detected:At the beginning we didn´t know exactly how to implement the version of the classes. We decided how to fix that following what we decided in Meeting #8.
 
 Version 0.7.0
 # 5. TESTING
