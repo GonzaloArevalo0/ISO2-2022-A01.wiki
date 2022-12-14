@@ -66,5 +66,6 @@ Problems detected: At the begining we didn´t know exactly how to implement the 
 
 Version 0.2.0
  
+
 # 5. TESTING
 Not Done
