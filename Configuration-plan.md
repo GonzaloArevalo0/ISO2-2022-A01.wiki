@@ -41,35 +41,44 @@ In the iteration 1 we add the login functionality to the system, as a result, we
 
 **2. Iteration 2:** v0.1.0 → v.0.2.0
 
-In the iteration 2 we add the busines profile management to the system, as a result, we increase the minor in 1 unit. Considering we can have erros in implementation, this could lead to the version of the system v.0.2.X, in which those X bug fixes would be performed in the branch “it2-testing”.
+In the iteration 2 we add the business profile management to the system, as a result, we increase the minor in 1 unit. Considering we can have erros in implementation, this could lead to the version of the system v.0.2.X, in which those X bug fixes would be performed in the branch “it2-testing”.
 
 **3. Iteration 3:*** v0.2.0 → v.0.3.0
 
-In the iteration 3 we add the route planning management functionality to the system, as a result, we increase the minor in 1 unit. Considering we can have erros in implementation, this could lead to the version of the system v.0.3.X, in which those X bug fixes would be performed in the branch “it3-testing”.
+In the iteration 3 we add the route planning management functionality to the system, as a result, we increase the minor in 1 unit. Considering we can have errors in implementation, this could lead to the version of the system v.0.3.X, in which those X bug fixes would be performed in the branch “it3-testing”.
 
 **4. Iteration 4:** v0.3.0 → v.0.4.0
 
-In the iteration 4 we add offers to pilgrim management functionality to the system, as a result, we increase the minor in 1 unit. Considering we can have erros in implementation, this could lead to the version of the system v.0.4.X, in which those X bug fixes would be performed in the branch “it4-testing”.
+In the iteration 4 we add offers to pilgrim management functionality to the system, as a result, we increase the minor in 1 unit. Considering we can have errors in implementation, this could lead to the version of the system v.0.4.X, in which those X bug fixes would be performed in the branch “it4-testing”.
 
 **5. Iteration 5:** v0.4.0 → v.0.5.0
 
-In the iteration 5 we add the current position information functionality to the system, as a result, we increase the minor in 1 unit. Considering we can have erros in implementation, this could lead to the version of the system v.0.5.X, in which those X bug fixes would be performed in the branch “it5-testing”.
+In the iteration 5 we add the current position information functionality to the system, as a result, we increase the minor in 1 unit. Considering we can have errors in implementation, this could lead to the version of the system v.0.5.X, in which those X bug fixes would be performed in the branch “it5-testing”.
 
 **6. Iteration 6:** v0.5.0 → v.0.6.0
 
-In the iteration 6 we add business comment section management functionality to the system, as a result, we increase the minor in 1 unit. Considering we can have erros in implementation, this could lead to the version of the system v.0.6.X, in which those X bug fixes would be performed in the branch “it6-testing”.
+In the iteration 6 we add business comment section management functionality to the system, as a result, we increase the minor in 1 unit. Considering we can have errors in implementation, this could lead to the version of the system v.0.6.X, in which those X bug fixes would be performed in the branch “it6-testing”.
 
 **7. Iteration 7:** v0.6.0 → v.0.7.0
 
-In the iteration 7 we add route blog administration functionality to the system, as a result, we increase the minor in 1 unit. Considering we can have erros in implementation, this could lead to the version of the system v.0.7.X, in which those X bug fixes would be performed in the branch “it7-testing”.
+In the iteration 7 we add route blog administration functionality to the system, as a result, we increase the minor in 1 unit. Considering we can have errors in implementation, this could lead to the version of the system v.0.7.X, in which those X bug fixes would be performed in the branch “it7-testing”.
 
 **8. Iteration 8:** v0.7.0 → v.0.8.0
 
-In the iteration 8 we add pilgrims comment section management functionality to the system, as a result, we increase the minor in 1 unit. Considering we can have erros in implementation, this could lead to the version of the system v.0.8.X, in which those X bug fixes would be performed in the branch “it8-testing”.
+In the iteration 8 we add pilgrims comment section management functionality to the system, as a result, we increase the minor in 1 unit. Considering we can have errors in implementation, this could lead to the version of the system v.0.8.X, in which those X bug fixes would be performed in the branch “it8-testing”.
 
 **9. Iteration 9:** v0.8.0 → v.0.9.0
 
-In the iteration 9 we add the consult statistics functionality to the system, as a result, we increase the minor in 1 unit. Considering we can have erros in implementation, this could lead to the version of the system v.0.9.X, in which those X bug fixes would be performed in the branch “it9-testing”.
+In the iteration 9 we add the consult statistics functionality to the system, as a result, we increase the minor in 1 unit. Considering we can have errors in implementation, this could lead to the version of the system v.0.9.X, in which those X bug fixes would be performed in the branch “it9-testing”.
+
+**8. Alpha release:** v.0.9.0 → v.1.0.0-alpha
+The alpha release version should contain full functionality of the systems but may have some errors and bugs. If there will be a need to fix any error at that stage will provide versions v.1.0.0-alpha.X where X represents a number correlated to a bug fix.
+
+**9. Beta release:** v.1.0.0-alpha → v.1.0.0-beta
+The beta release version should contain the full functionality of the systems and be free of errors and bugs. Nevertheless, if a fix occurs versioning will be the same as in the alpha version.
+
+**10. Final release v.1.0.0-beta → v.1.0.0** 
+
 
 Visual paradigm files will follow the same rules described previously and will increment once a new diagram is implemented.
 
@@ -88,3 +97,9 @@ An example of this versioning rules:
 * Design diagram of iteration 8: Pilgrimfy-v8.2.0
 
 * Fixed error in Design diagram of iteration 2: Pilgrimfy-v2.2.1
+
+# 5. RELEASE PLAN
+* The alpha version (v.1.0.0-alpha) will be released on 15th of December 2022. It will contain the full functionality of the systems but may have some errors and bugs.
+* The beta version (v.1.0.0-beta) will be released on 19th of December 2022. It will contain the full functionality of the systems and be free of errors and bugs.
+* The final version (v.1.0.0) will be released on 21st of December 2022. This version will be commercialized and made available for the users. This version will also contain public API.
+
