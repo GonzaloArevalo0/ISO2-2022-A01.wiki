@@ -48,7 +48,7 @@ We have decided to implement this methods in classes we already have and upload 
  
 ```
 
-Problems detected:At the beginning we didn´t know exactly how to implement the version of the classes. We decided how to fix that following what we decided in Meeting #8.
+Problems detected:At the beginning we didn´t know exactly how to implement the version of the classes. We decided how to fix that following what we decided in Meeting #8. Also, we changed the image of the design.
 
 Version 0.6.0
 # 5. TESTING
