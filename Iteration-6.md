@@ -23,7 +23,7 @@ Done by Lucía and Alejandro (1st December)
 For design part we made a Static Class Diagram of a Design Model with the presentation, domain and persistence layers:
 
 
-![](https://github.com/GonzaloArevalo0/ISO2-2022-A01/blob/documentation/wikiPhotos/IT6%20Desing.png)
+![](https://github.com/GonzaloArevalo0/ISO2-2022-A01/blob/documentation/wikiPhotos/IT6Design.png)
 # 4. IMPLEMENTATION
 
 Done by Gonzalo G (2nd December)
