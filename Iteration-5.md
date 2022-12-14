@@ -28,13 +28,20 @@ Done by Gonzalo G (30th November)
 
 We have decided to implement this classes in this iteration:
 ```
-Position v0.5.0
+
+   * Server_Domain
+
+    - Position v0.1.0
  
-PositionController v0.5.0
- *Function calculate_current_position v.0.5.0
- *Function display_resources v.0.5.0
+    - PositionController v0.1.0
+       calculate_current_position() v.0.1.0
+       display_resources() v.0.1.0
 
  
 ```
+Problems detected:At the begining we didn´t know exactly how to implement the version of the classes. We decided how to fix that following what we decided in Meeting #8.
+
+Version 0.5.0
+
 # 5. TESTING
 Not Done
