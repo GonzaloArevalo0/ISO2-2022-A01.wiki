@@ -157,7 +157,7 @@ Total number of time need to finish iterations is estimated for 239 hours. In or
 [Download link](https://github.com/GonzaloArevalo0/ISO2-2022-A01/blob/documentation/planning_schedule.xlsx) for a better quality.
 
 
-We estimate that we end iterations until 9th of December. We planed to make alpha release on 12th of December and a final release on 16th of December. 
+We estimate that we end iterations until 9th of December. Moreover, as stated in configuration management, we planed to make alpha release on 15th of December, beta release on 19th of December and a final release on 21st of December. 
 
 # 7. BUDGET
 
