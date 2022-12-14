@@ -34,18 +34,38 @@ Done by Gonzalo G (5th December)
 
 We have decided to implement this classes in this iteration:
 ```
-Blog v0.7.0
+   * Server_Domain:
 
-BlogController v0.7.0
- *Function create_blog v0.7.0
- *Function delete_blog v0.7.0
- *Function add_photo v0.7.0
- *Function delete_photo v0.7.0
- *Function add_comment v0.7.0
- *Function modify_comment v0.7.0
- *Function delete_comment v0.7.0
- *Function add_pinterest v0.7.0
- *Function delete_pinterest v0.7.0
+      -Blog v0.1.0 
+        
+        getDate_creation() v0.1.0
+
+        setDate_creation() v0.1.0
+
+      -BlogController v0.1.0
+
+        create_blog() v0.1.0
+
+        delete_blog() v0.1.0
+
+        add_photo() v0.1.0
+
+        delete_photo() v0.1.0
+
+        add_comment() v0.1.0
+
+        modify_comment() v0.1.0
+
+        delete_comment() v0.1.0
+
+        add_pinterest() v0.1.0
+
+        delete_pinterest() v0.1.0
+
+
 ```
+Problems detected:At the begining we didn´t know exactly how to implement the version of the classes. We decided how to fix that following what we decided in Meeting #8.
+
+Version 0.7.0
 # 5. TESTING
 Not done
