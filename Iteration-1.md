@@ -29,18 +29,32 @@ For design part we made a Static Class Diagram of a Design Model with the presen
 Done by Gonzalo Gómez (23rd November)
 
 For implementing this parts we have decided to implement this classes:
+```
+  * Presentation:
 
-  Client: v0.1.0
+   - JFrameLogin:v0.1.0
+      
+ * Client_Domain:
 
-  Client_Controller: v0.1.0
+   - ClientControl: v0.1.0
 
-  ClientControl: v0.1.0
+ * Server_Domain:
 
-  BusinessOwner: v0.1.0
+   - Client: v0.1.0
 
-  AppOwner: v0.1.0
-  
-  DBAgent: v0.1.0
-  
+   - Client_Controller: v0.1.0
+ 
+   - BusinessOwner: v0.1.0
+
+   - AppOwner: v0.1.0
+
+  * Persistence:
+
+   - DBAgent: v0.1.0
+  ```
+
+System Version:v0.1.0
+
+
 # 5 TESTING
 Not done
