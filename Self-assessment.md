@@ -1,5 +1,9 @@
 # As a group
 Trace of the workflow
+When doing the iterations, we have used the concept of iterative and incremental. In addition, for a better understanding we have decided to make one component in each iteration, as we can see in this table:
+
+
+
 
 # Individually
 
