@@ -36,7 +36,7 @@ Done by Gonzalo G (7th November)
 
 We have decided to implement this classes in this iteration:
 ```
-   *Server_Domain:
+   * Server_Domain:
 
     - Comment v0.1.0
 
