@@ -11,6 +11,8 @@ cuando integramos es por ej hacer un objeto de una clase de otro paquete
 
 podemos tener del c1 el paquete de presentacion, logica de dominio y persistencia. Igual para el paquete 2, 3 ... y del c1 y c2 persistencia van a importar del paquete peristencia.agenteDB (reutilizamos)
 
+Poner consejos para los del año que viene en la opinion
+
 ![](https://github.com/GonzaloArevalo0/ISO2-2022-A01/blob/documentation/wikiPhotos/Tabla.png)
 
 
