@@ -13,7 +13,7 @@ podemos tener del c1 el paquete de presentacion, logica de dominio y persistenci
 
 Poner consejos para los del año que viene en la opinion
 
-![](https://github.com/GonzaloArevalo0/ISO2-2022-A01/blob/documentation/wikiPhotos/Tabla.png)
+![](https://github.com/GonzaloArevalo0/ISO2-2022-A01/blob/documentation/wikiPhotos/TablaGeneral.PNG)
 
 As a group, we have found this project a good way to understand all the processes in the production chain of real and quality software. Throughout the project, we have overcome different issues as best we could, but at this point, we have realized that our approach in certain phases was not ideal. 
 
