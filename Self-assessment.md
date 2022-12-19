@@ -40,9 +40,17 @@ Overall, we took different approaches based on our inexperience that affected th
 # Individually
 
 
-## Gonzalo
+## Gonzalo Arévalo
+### Individual score
+### What have I improved as software engineer?
+
+## Gonzalo Gómez
 ### Individual score
 ### What have I improved as software engineer? 
+
+## Alejandro
+### Individual score
+### What have I improved as software engineer?  
 
 ## Lucía
 ### Individual score
