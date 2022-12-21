@@ -4,16 +4,8 @@ When doing the iterations, we have used the concept of iterative and incremental
 
 In each row we include the new classes or the ones modified
 
-columna de paquete
-hacer diagrama de componentes, cada componente va a tener varios paquetesy cada paquete varias clases
-hacer paquete de persistencia, utiles(leer por teclado, y metodos basicos) que se van a air reutilizando
-cuando integramos es por ej hacer un objeto de una clase de otro paquete
 
-podemos tener del c1 el paquete de presentacion, logica de dominio y persistencia. Igual para el paquete 2, 3 ... y del c1 y c2 persistencia van a importar del paquete peristencia.agenteDB (reutilizamos)
-
-Poner consejos para los del año que viene en la opinion
-
-![](https://github.com/GonzaloArevalo0/ISO2-2022-A01/blob/documentation/wikiPhotos/TablaGeneral.PNG)
+![](https://github.com/GonzaloArevalo0/ISO2-2022-A01/blob/documentation/wikiPhotos/TablaFinal.png)
 
 As a group, we have found this project a good way to understand all the processes in the production chain of real and quality software. Throughout the project, we have overcome different issues as best we could, but at this point, we have realized that our approach in certain phases was not ideal. 
 
