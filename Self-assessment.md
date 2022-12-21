@@ -75,7 +75,13 @@ To sum up, I think this project has helped me to improve both my soft skills and
   
 ## Lucía
 ### Individual score
+
+In my opinion, at the beginning of the project we were a bit confuse of what we exactly have to do. Moreover, from my point of view we have worked very well as a team dealing with all the problems that have arisen, especially in the first steps when we had to make the plan, since it seemed impossible to know exactly when we were going to do each part of this big project. With effort from all the members of the group we have managed to finish it properly, this is why I think we deserve a good mark.
+
+
 ### What have I improved as software engineer? 
+
+As I mentioned before, by doing this work we have managed to do things that at the beginning of the course seemed difficult to do, like setting the dates of all the tasks without knowing exactly how long each one was going to take us. I think I have improved as a software engineer because with this project I have not only learned how to apply UDP, but also it has brought me closer to how our life can be when we start working.
 
 ## Jakub
 ### Individual score
@@ -87,5 +93,16 @@ To sum up, I think this project has helped me to improve both my soft skills and
 As a group, we feel that we have generally been able to acquire the required competences. We also feel that the workload is not disproportionate; you have to spend a lot more time on the planning phase, but once you have done that, the rest is quicker. Key to this practice is the fact that all members of the group collaborate and work together to deliver things on time, otherwise it can become a nightmare for the team.
 
 As a small criticism, we believe that sometimes doing things without knowing at all the phases of UDP can be quite counterproductive. Because of this, it is unrealistic to deliver a poorly done project in a general way and it is at the end when you really realize how things are done right. But we also know that this is due to the nature of the subject organisation and the synchronization with other groups. However, this also helped us understand the concepts of the subject as failing is sometimes the only way to learn and success. 
+
+# Advices for future software engineering students
+
+We would like to give some tips to future students who read our wiki looking for inspiration to carry out their project. 
+
+Looking at repositories from previous years does not hurt, but you have to understand at all times what is being done and think about whether this is really the approach you want to give to your work.
+
+It is really important to have frequent meetings where you decide what each member of the group is going to do, as well as having a decisive leader who knows what to do when something goes wrong. It is also important to get feedback from the teacher to know if the way you are going on is the right way. 
+
+
+Finally, we want to mention that if at some point of the project you are a bit lost it is normal, but if you work well, at the end of the project you will realize the really important things you have learned and how much you have improved as software engineers.
 
 
