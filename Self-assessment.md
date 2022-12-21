@@ -55,7 +55,17 @@ In conclusion, I think I have been able to acquire the required competences of t
 
 ## Gonzalo Gómez
 ### Individual score
-### What have I improved as software engineer? 
+
+To start with, I think that the communication between all the members of the group has been really good,and everyone has been really collaborative and engaged with this project. A remarkable thing is that everyone uploaded everything of time and when someone commited a mistake or had any doubt, the rest of the group was willing to help in order to have better results.
+
+In general I think that the job distribution was balance and everyone had his task without feeling really stressed thing,that I think is mandatory in order to have a good group dynamic and also to achieve better results, and I also believe that finally took into account how projects are done in our field and also how to work better as a group. 
+  
+
+### What have I improved as software engineer?
+ 
+As a software engineer,I have learned the importance of following a methodology because it is not the same to work in a small project than in a big project,because, in my point of view if there is no organization it is impossible to make this type of work.
+
+Also I have learned UDP in a much better way than I would studying, because when things are done practically are understood better, also I realized that a lot of things that didn´t seem to be important are important (e.g components,day of delivery).Furthermore I believe that this has given me a more accurate idea of I am going to work in the future,and the confirmation that if a team work together with respect for each other and doing everyone their part of the job on time things are easier for everyone          
 
 ## Alejandro
 ### Individual score
