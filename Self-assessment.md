@@ -42,7 +42,16 @@ Overall, we took different approaches based on our inexperience that affected th
 
 ## Gonzalo Arévalo
 ### Individual score
+
+Overall, I think we have managed to work as a group as intended. This can be seen throughout the whole workflow having as a result a completed project meeting the deadline. As a project manager, I am proud of all the members of the group as they did their parts and did everything that was given to them throughout the project. Thanks to this, I consider that the workload was not disproportionate and after finishing the planning, the rest of the work was more bearable and less tedious.
+
+Also as a project manager, I take full responsibility for decision making throughout the work. I want to remark again that the team members did all the things that were demanded from them, so independently of achieving a good or bad result in the delivery (that I think is not the most important objective), we communicated pretty well with each other being this a key for success.
+
 ### What have I improved as software engineer?
+
+As a software engineer, I have learnt how to organize a software project and realizing the importance of good planning, which is key for the rest of the UDP phases. I consider that throughout the project, I have learned how these phases are carried out and how they relate to each other, and it was only at the end of the project, when I understood the component paradigm and what is the real objective of the iterations. This is best reflected in the assessment group section. 
+
+In conclusion, I think I have been able to acquire the required competences of the subject and above all I will keep this final phase of the project, where I have really been able to have a complete vision of the whole process of software development.
 
 ## Gonzalo Gómez
 ### Individual score
@@ -62,3 +71,9 @@ Overall, we took different approaches based on our inexperience that affected th
 
 
 # My perception and assessment of the course
+
+As a group, we feel that we have generally been able to acquire the required competences. We also feel that the workload is not disproportionate; you have to spend a lot more time on the planning phase, but once you have done that, the rest is quicker. Key to this practice is the fact that all members of the group collaborate and work together to deliver things on time, otherwise it can become a nightmare for the team.
+
+As a small criticism, we believe that sometimes doing things without knowing at all the phases of UDP can be quite counterproductive. Because of this, it is unrealistic to deliver a poorly done project in a general way and it is at the end when you really realize how things are done right. But we also know that this is due to the nature of the subject organisation and the synchronization with other groups. However, this also helped us understand the concepts of the subject as failing is sometimes the only way to learn and success. 
+
+
