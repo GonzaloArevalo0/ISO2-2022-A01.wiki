@@ -3,7 +3,7 @@ This section corresponds to the Second Theoretical Exercise. The workload is dis
 ### Problem 1
 Done by Jakub
 
-**Link to the repository:**
+**Link to the repository:** https://github.com/KubaKonieczny/ISO2-2022-A01-Testing-P1
 
 ### Problem 2
 Done by Gonzalo Arévalo and Gonzalo Gómez
