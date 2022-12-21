@@ -59,8 +59,18 @@ In conclusion, I think I have been able to acquire the required competences of t
 
 ## Alejandro
 ### Individual score
+
+To begin with, I think that all members of the team have worked very well as all tasks have been uploaded on time and there has been no delay whatsoever. This synchronisation is due to the good planning of the project at the beginning and the good harmony and cooperation between the team members. I would also like to highlight the meetings as they have been very collaborative and useful for the realisation of the project as its difficulty increased and new doubts arose.  
+
+In general, I have felt comfortable in the team, especially with my work partner and with the leader, because if there was a problem we solved it in a cooperative way. In conclusion, regardless of the final grade, I think that we all learnt new things, especially on software engineering, and gained experience that may be useful in the future.
+
+
 ### What have I improved as software engineer?  
 
+As a software engineer I have learnt the importance of a good planning in a software project, because starting from a solid base you can achieve incredible things. Also,the way they work in the sector, because the simulation that we have tried in this group I think has been quite good and above all the communication between the members of the group, which is the most fundamental part, because with a good communication it takes less time to finish the project and there are less problems.
+
+To sum up, I think this project has helped me to improve both my soft skills and my skills as a software engineer and above all to acquire the competences that this subject demands.
+  
 ## Lucía
 ### Individual score
 ### What have I improved as software engineer? 
