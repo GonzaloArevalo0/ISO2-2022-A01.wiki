@@ -94,6 +94,10 @@ As a group, we feel that we have generally been able to acquire the required com
 
 As a small criticism, we believe that sometimes doing things without knowing at all the phases of UDP can be quite counterproductive. Because of this, it is unrealistic to deliver a poorly done project in a general way and it is at the end when you really realize how things are done right. But we also know that this is due to the nature of the subject organisation and the synchronization with other groups. However, this also helped us understand the concepts of the subject as failing is sometimes the only way to learn and success. 
 
+## Self-assessment as a group
+
+We all agreed that a deserved mark of your project should be between **8 and a 9**. We think that the overall work of the team has fulfilled all the requirements and, the most important thing, acquire the concepts and objectives of the subject. During all the laboratory project time, we have been failing and succeeding making the a better understanding of the goals. The wiki reflects all these mistakes and improvements made during the course project.
+
 # Advices for future software engineering students
 
 We would like to give some tips to future students who read our wiki looking for inspiration to carry out their project. 
