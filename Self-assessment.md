@@ -85,8 +85,10 @@ As I mentioned before, by doing this work we have managed to do things that at t
 
 ## Jakub
 ### Individual score
-### What have I improved as software engineer? 
+I think every one in the team worked hard and everyone was committed to their tasks. Working in this team was very engaging and it was much easier to learn in that way. The team was every helpful and understanding. I really enjoyed this project and I have learnt new things. 
 
+### What have I improved as software engineer? 
+First of all this subject gave me a different perspective on planning and managing a project. Moreover, it showed me how important is good planning, work distribution, and collaboration. I improved my git flow skills, which are necessary to become a programmer, and also I got to know the UDP methodology. I think I also improved my team skills. Additionally, I found out how hard it is to manage a real software project. 
 
 # My perception and assessment of the course
 
